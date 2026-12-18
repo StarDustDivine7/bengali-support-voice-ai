@@ -1,0 +1,29 @@
+
+.venv/
+
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# AI training outputs
+outputs/
+checkpoints/
+flagged/
+
+# Audio files
+audio_outputs/
+*.mp3
+*.wav
+
+# Large dataset
+amazon_india_customer_support_policy_kb_50mb_plus.json
+
+# Model files
+*.safetensors
+*.bin
+*.pt

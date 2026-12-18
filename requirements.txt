@@ -1,0 +1,17 @@
+torch
+transformers
+# peft
+# trl
+# datasets
+accelerate
+gradio
+pydantic==2.10.6
+faster-whisper
+# edge-tts
+elevenlabs
+python-dotenv
+deep-translator
+# ChatTTS
+# torchaudio
+# soundfile
+# numpy
