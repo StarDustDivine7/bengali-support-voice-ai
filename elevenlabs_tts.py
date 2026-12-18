@@ -4,7 +4,9 @@ import os
 import uuid
 from bengali_normalizer import normalize_bengali_for_tts
 from dotenv import load_dotenv
+# pyrefly: ignore[missing-import]
 from elevenlabs.client import ElevenLabs
+# pyrefly: ignore[missing-import]
 from elevenlabs.types import VoiceSettings
 
 load_dotenv()

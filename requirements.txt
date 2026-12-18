@@ -15,3 +15,5 @@ deep-translator
 # torchaudio
 # soundfile
 # numpy
+sentence-transformers
+pypdf python-docx
