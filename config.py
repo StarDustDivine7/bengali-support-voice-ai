@@ -101,6 +101,16 @@ class Settings:
     asterisk_ari_password: str = os.getenv("ASTERISK_ARI_PASSWORD", "thinklab")
     asterisk_ari_app: str = os.getenv("ASTERISK_ARI_APP", "thinklab-ai")
 
+    # ── LiveKit self-hosted SIP + Agents ─────────────────────────────────────
+    livekit_url: str = os.getenv("LIVEKIT_URL", "ws://127.0.0.1:7880")
+    livekit_api_key: str = os.getenv("LIVEKIT_API_KEY", "")
+    livekit_api_secret: str = os.getenv("LIVEKIT_API_SECRET", "")
+    livekit_sip_uri: str = os.getenv("LIVEKIT_SIP_URI", "sip:agent@thinkkit-sip:5060")
+    livekit_agent_name: str = os.getenv("LIVEKIT_AGENT_NAME", "thinklab-bengali-agent")
+    deepgram_api_key: str = os.getenv("DEEPGRAM_API_KEY", "")
+    deepgram_model: str = os.getenv("DEEPGRAM_MODEL", "nova-3")
+    deepgram_language: str = os.getenv("DEEPGRAM_LANGUAGE", "bn")
+
     # ── Storage ───────────────────────────────────────────────────────────────
     database_path: str = os.getenv(
         "DATABASE_PATH", "storage/database/thinklab.db"

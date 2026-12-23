@@ -8,8 +8,10 @@
     "gender": "male",
     "address": "12 Ballygunge Place, Kolkata 700019",
     "email": "subham.chatterjee@example.com",
-    "consent_given": true,
-    "opted_out": false
+    "consent_given": 1,
+    "opted_out": 0,
+    "created_at": "2026-12-23T11:32:20.603913",
+    "updated_at": "2026-12-23T12:16:20.821915"
   },
   {
     "id": "PAT002",
@@ -20,8 +22,10 @@
     "gender": "female",
     "address": "45 Lake Road, Kolkata 700029",
     "email": "rina.das@example.com",
-    "consent_given": true,
-    "opted_out": false
+    "consent_given": 1,
+    "opted_out": 0,
+    "created_at": "2026-12-23T11:32:20.605951",
+    "updated_at": "2026-12-23T12:16:20.824321"
   },
   {
     "id": "PAT003",
@@ -32,8 +36,10 @@
     "gender": "male",
     "address": "78 Behala Chowrasta, Kolkata 700034",
     "email": "",
-    "consent_given": true,
-    "opted_out": false
+    "consent_given": 1,
+    "opted_out": 0,
+    "created_at": "2026-12-23T11:32:20.607665",
+    "updated_at": "2026-12-23T12:16:20.826254"
   },
   {
     "id": "PAT004",
@@ -44,8 +50,10 @@
     "gender": "female",
     "address": "23 Salt Lake Sector V, Kolkata 700091",
     "email": "priyanka.saha@example.com",
-    "consent_given": true,
-    "opted_out": false
+    "consent_given": 1,
+    "opted_out": 0,
+    "created_at": "2026-12-23T11:32:20.609291",
+    "updated_at": "2026-12-23T12:16:20.828228"
   },
   {
     "id": "PAT005",
@@ -56,8 +64,10 @@
     "gender": "male",
     "address": "5 Jadavpur, Kolkata 700032",
     "email": "arun.roy@example.com",
-    "consent_given": true,
-    "opted_out": false
+    "consent_given": 1,
+    "opted_out": 0,
+    "created_at": "2026-12-23T11:32:20.610922",
+    "updated_at": "2026-12-23T12:16:20.831743"
   },
   {
     "id": "PAT006",
@@ -68,7 +78,9 @@
     "gender": "male",
     "address": "Kolkata, West Bengal",
     "email": "",
-    "consent_given": true,
-    "opted_out": false
+    "consent_given": 1,
+    "opted_out": 0,
+    "created_at": "2026-12-23T11:32:20.612891",
+    "updated_at": "2026-12-23T12:16:20.834153"
   }
 ]

@@ -5,11 +5,15 @@ services:
     ports:
       - "5060:5060/udp"
       - "8088:8088/tcp"
-      - "10000-10099:10000-10099/udp"
+      # Shifted above LiveKit SIP's 10010-10019/udp range to avoid port collision.
+      - "10100-10199:10100-10199/udp"
       # NOTE: no publish for 7001/udp. RTP flows container → host via
       # host.docker.internal (Docker Desktop handles it); publishing the
       # port would make Docker's UDP proxy bind host:7001 and race with
       # the Python RTP server for Asterisk's packets.
+    networks:
+      - default
+      - livekit_default
     volumes:
       - ./config/http.conf:/etc/asterisk/http.conf:ro
       - ./config/ari.conf:/etc/asterisk/ari.conf:ro
@@ -24,6 +28,10 @@ services:
       # it so recording survives container recreation.
       - asterisk-recordings:/var/spool/asterisk/recording
     restart: unless-stopped
+
+networks:
+  livekit_default:
+    external: true
 
 volumes:
   asterisk-recordings:
