@@ -1,0 +1,1307 @@
+2026-12-19 19:54:25,429 [INFO] __main__: ============================================================
+2026-12-19 19:54:25,429 [INFO] __main__: ThinkLab Voice AI starting up …
+2026-12-19 19:54:25,429 [INFO] __main__: ============================================================
+2026-12-19 19:54:25,429 [INFO] __main__: Initialising database …
+2026-12-19 19:54:25,432 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 19:54:25,433 [INFO] db: Seeded 8 doctors
+2026-12-19 19:54:25,435 [INFO] db: Seeded 12 lab tests
+2026-12-19 19:54:25,458 [INFO] db: Seeded 5 patients
+2026-12-19 19:54:25,458 [INFO] __main__: Database ready
+2026-12-19 19:54:25,458 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-19 19:54:25,492 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 19:54:25,493 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 19:54:25,796 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-19 19:54:25,803 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 19:54:25,803 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-19 19:54:25,803 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-19 19:54:26,713 [INFO] __main__: STT ready
+2026-12-19 19:54:26,713 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 19:54:26,720 [INFO] __main__: Conversation engine ready
+2026-12-19 19:54:26,721 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-19 19:54:26,723 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-19 19:54:28,149 [ERROR] elevenlabs_tts: ElevenLabs client init failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 19:54:28,149 [WARNING] elevenlabs_tts: ElevenLabs TTS warmup failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 19:54:29,333 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-19 19:54:32,003 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-19 19:54:32,056 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-19 19:54:32,078 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-19 19:54:32,080 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 19:54:32,428 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 19:54:34,547 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 19:54:34,549 [INFO] intent_classifier: Qwen intent classifier ready in 7.8s
+2026-12-19 20:04:17,892 [INFO] __main__: ============================================================
+2026-12-19 20:04:17,892 [INFO] __main__: ThinkLab Voice AI starting up …
+2026-12-19 20:04:17,892 [INFO] __main__: ============================================================
+2026-12-19 20:04:17,892 [INFO] __main__: Initialising database …
+2026-12-19 20:04:17,895 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 20:04:17,896 [INFO] db: Seeded 8 doctors
+2026-12-19 20:04:17,897 [INFO] db: Seeded 12 lab tests
+2026-12-19 20:04:17,922 [INFO] db: Seeded 5 patients
+2026-12-19 20:04:17,922 [INFO] __main__: Database ready
+2026-12-19 20:04:17,922 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-19 20:04:17,951 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 20:04:17,952 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 20:04:18,224 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-19 20:04:18,227 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 20:04:18,228 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-19 20:04:18,228 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-19 20:04:18,960 [INFO] __main__: STT ready
+2026-12-19 20:04:18,960 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 20:04:18,967 [INFO] __main__: Conversation engine ready
+2026-12-19 20:04:18,968 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-19 20:04:18,970 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-19 20:04:19,544 [ERROR] elevenlabs_tts: ElevenLabs client init failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:04:19,544 [WARNING] elevenlabs_tts: ElevenLabs TTS warmup failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:04:20,796 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-19 20:04:21,143 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-19 20:04:21,191 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-19 20:04:21,332 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:04:21,664 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:04:22,184 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-19 20:04:23,305 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 20:04:23,306 [INFO] intent_classifier: Qwen intent classifier ready in 4.3s
+2026-12-19 20:05:06,328 [INFO] session_manager: Session created call_id=CALL-82E802BD5A4E phone=+916290923609 direction=inbound
+2026-12-19 20:05:06,344 [ERROR] elevenlabs_tts: ElevenLabs client init failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:05:06,345 [WARNING] __main__: Greeting TTS failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:05:12,536 [INFO] session_manager: Session created call_id=CALL-FA144C905750 phone=+916290923609 direction=inbound
+2026-12-19 20:05:12,544 [ERROR] elevenlabs_tts: ElevenLabs client init failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:05:12,544 [WARNING] __main__: Greeting TTS failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:05:13,504 [INFO] session_manager: Session created call_id=CALL-C3603DEB9540 phone=+916290923609 direction=inbound
+2026-12-19 20:05:13,512 [ERROR] elevenlabs_tts: ElevenLabs client init failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:05:13,512 [WARNING] __main__: Greeting TTS failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:05:14,319 [INFO] session_manager: Session created call_id=CALL-0584A3F4F5D1 phone=+916290923609 direction=inbound
+2026-12-19 20:05:14,330 [ERROR] elevenlabs_tts: ElevenLabs client init failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:05:14,330 [WARNING] __main__: Greeting TTS failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:05:15,395 [INFO] session_manager: Session created call_id=CALL-A24E4F3D1D9F phone=+916290923609 direction=inbound
+2026-12-19 20:05:15,403 [ERROR] elevenlabs_tts: ElevenLabs client init failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:05:15,403 [WARNING] __main__: Greeting TTS failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:05:19,570 [INFO] session_manager: Session created call_id=CALL-255B499C952D phone=+916290923609 direction=inbound
+2026-12-19 20:05:19,577 [ERROR] elevenlabs_tts: ElevenLabs client init failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:05:19,577 [WARNING] __main__: Greeting TTS failed: The websockets package is required for realtime speech-to-text. Install it with: pip install websockets
+2026-12-19 20:10:20,680 [INFO] __main__: ============================================================
+2026-12-19 20:10:20,680 [INFO] __main__: ThinkLab Voice AI starting up …
+2026-12-19 20:10:20,680 [INFO] __main__: ============================================================
+2026-12-19 20:10:20,681 [INFO] __main__: Initialising database …
+2026-12-19 20:10:20,683 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 20:10:20,685 [INFO] db: Seeded 8 doctors
+2026-12-19 20:10:20,686 [INFO] db: Seeded 12 lab tests
+2026-12-19 20:10:20,707 [INFO] db: Seeded 5 patients
+2026-12-19 20:10:20,707 [INFO] __main__: Database ready
+2026-12-19 20:10:20,707 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-19 20:10:20,737 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 20:10:20,738 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 20:10:20,980 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-19 20:10:20,984 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 20:10:20,984 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-19 20:10:20,984 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-19 20:10:21,724 [INFO] __main__: STT ready
+2026-12-19 20:10:21,724 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 20:10:21,731 [INFO] __main__: Conversation engine ready
+2026-12-19 20:10:21,733 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-19 20:10:21,734 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-19 20:10:22,244 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-19 20:10:23,434 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:10:23,452 [INFO] elevenlabs_tts: ElevenLabs TTS warmup successful
+2026-12-19 20:10:23,606 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-19 20:10:23,953 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-19 20:10:23,976 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-19 20:10:24,198 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:10:24,619 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:10:24,912 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-19 20:10:26,282 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 20:10:26,284 [INFO] intent_classifier: Qwen intent classifier ready in 4.6s
+2026-12-19 20:10:53,816 [INFO] session_manager: Session created call_id=CALL-B835A9E18B51 phone=+916290923609 direction=inbound
+2026-12-19 20:10:57,686 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:11:06,192 [INFO] session_manager: Session created call_id=CALL-8F46B3026C40 phone=+916290923609 direction=inbound
+2026-12-19 20:11:11,509 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:11:27,369 [INFO] conversation_engine: [CALL-8F46B3026C40] intent=unknown text='ami doctor dakhata chai '
+2026-12-19 20:11:30,601 [INFO] conversation_engine: Gemini client initialised (gemini-2.0-flash)
+2026-12-19 20:11:31,182 [WARNING] conversation_engine: Gemini failed (400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]), trying Groq …
+2026-12-19 20:11:31,252 [INFO] conversation_engine: Groq client initialised (llama-3.3-70b-versatile)
+2026-12-19 20:11:31,688 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-19 20:11:31,690 [ERROR] conversation_engine: Groq also failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-12-19 20:11:31,691 [ERROR] conversation_engine: All LLMs unavailable — returning static fallback
+2026-12-19 20:11:31,705 [INFO] conversation_engine: [CALL-8F46B3026C40] reply generated in 5.68s
+2026-12-19 20:11:36,766 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:12:21,837 [INFO] conversation_engine: [CALL-8F46B3026C40] intent=unknown text='ami doctor dakhabo '
+2026-12-19 20:12:22,110 [WARNING] conversation_engine: Gemini failed (400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]), trying Groq …
+2026-12-19 20:12:22,325 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-19 20:12:22,326 [ERROR] conversation_engine: Groq also failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-12-19 20:12:22,326 [ERROR] conversation_engine: All LLMs unavailable — returning static fallback
+2026-12-19 20:12:22,338 [INFO] conversation_engine: [CALL-8F46B3026C40] reply generated in 1.47s
+2026-12-19 20:12:26,677 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:12:40,934 [INFO] session_manager: Session created call_id=CALL-76D63C02C274 phone=+916290923609 direction=inbound
+2026-12-19 20:12:46,518 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:13:13,386 [INFO] conversation_engine: [CALL-76D63C02C274] intent=unknown text='ami doctor dakhata chai '
+2026-12-19 20:13:13,646 [WARNING] conversation_engine: Gemini failed (400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]), trying Groq …
+2026-12-19 20:13:13,859 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-19 20:13:13,860 [ERROR] conversation_engine: Groq also failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-12-19 20:13:13,860 [ERROR] conversation_engine: All LLMs unavailable — returning static fallback
+2026-12-19 20:13:13,871 [INFO] conversation_engine: [CALL-76D63C02C274] reply generated in 1.34s
+2026-12-19 20:13:18,540 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:13:58,586 [INFO] conversation_engine: [CALL-76D63C02C274] intent=book_appointment text='আমি ডাক্তার দেখাতে চাই '
+2026-12-19 20:13:58,831 [WARNING] conversation_engine: Gemini failed (400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]), trying Groq …
+2026-12-19 20:13:59,066 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-19 20:13:59,067 [ERROR] conversation_engine: Groq also failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-12-19 20:13:59,067 [ERROR] conversation_engine: All LLMs unavailable — returning static fallback
+2026-12-19 20:13:59,075 [INFO] conversation_engine: [CALL-76D63C02C274] reply generated in 0.49s
+2026-12-19 20:14:02,602 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:15:47,440 [INFO] __main__: ============================================================
+2026-12-19 20:15:47,440 [INFO] __main__: ThinkLab Voice AI starting up …
+2026-12-19 20:15:47,440 [INFO] __main__: ============================================================
+2026-12-19 20:15:47,440 [INFO] __main__: Initialising database …
+2026-12-19 20:15:47,443 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 20:15:47,444 [INFO] db: Seeded 8 doctors
+2026-12-19 20:15:47,445 [INFO] db: Seeded 12 lab tests
+2026-12-19 20:15:47,482 [INFO] db: Seeded 5 patients
+2026-12-19 20:15:47,482 [INFO] __main__: Database ready
+2026-12-19 20:15:47,482 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-19 20:15:47,513 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 20:15:47,513 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 20:15:47,761 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-19 20:15:47,766 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 20:15:47,766 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-19 20:15:47,766 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-19 20:15:48,492 [INFO] __main__: STT ready
+2026-12-19 20:15:48,492 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 20:15:48,500 [INFO] __main__: Conversation engine ready
+2026-12-19 20:15:48,502 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-19 20:15:48,503 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-19 20:15:49,058 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-19 20:15:50,399 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-19 20:15:50,710 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-19 20:15:50,733 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-19 20:15:50,810 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:15:50,819 [INFO] elevenlabs_tts: ElevenLabs TTS warmup successful
+2026-12-19 20:15:50,988 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:15:51,067 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:15:51,628 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-19 20:15:52,865 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 20:15:52,867 [INFO] intent_classifier: Qwen intent classifier ready in 4.4s
+2026-12-19 20:16:02,826 [INFO] session_manager: Session created call_id=CALL-CF9EEED39192 phone=+916290923609 direction=inbound
+2026-12-19 20:16:06,769 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:16:16,301 [INFO] conversation_engine: [CALL-CF9EEED39192] intent=unknown text='LLM_1581538710470158_fdzh76R4Y3VS42iNmOpl-v1DwrQ'
+2026-12-19 20:16:17,568 [INFO] conversation_engine: Gemini client initialised (gemini-2.0-flash)
+2026-12-19 20:16:18,156 [WARNING] conversation_engine: Gemini failed (400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]), trying Groq …
+2026-12-19 20:16:18,225 [INFO] conversation_engine: Groq client initialised (llama-3.3-70b-versatile)
+2026-12-19 20:16:18,654 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-19 20:16:18,656 [ERROR] conversation_engine: Groq also failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-12-19 20:16:18,657 [ERROR] conversation_engine: All LLMs unavailable — returning static fallback
+2026-12-19 20:16:18,672 [INFO] conversation_engine: [CALL-CF9EEED39192] reply generated in 3.77s
+2026-12-19 20:16:24,070 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:16:38,171 [INFO] conversation_engine: [CALL-CF9EEED39192] intent=book_appointment text='আমি ডাক্তার দেখাতে চাই '
+2026-12-19 20:16:38,492 [WARNING] conversation_engine: Gemini failed (400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]), trying Groq …
+2026-12-19 20:16:38,714 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-19 20:16:38,715 [ERROR] conversation_engine: Groq also failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-12-19 20:16:38,715 [ERROR] conversation_engine: All LLMs unavailable — returning static fallback
+2026-12-19 20:16:38,725 [INFO] conversation_engine: [CALL-CF9EEED39192] reply generated in 0.55s
+2026-12-19 20:16:43,216 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:21:06,654 [INFO] __main__: ============================================================
+2026-12-19 20:21:06,655 [INFO] __main__: ThinkLab Voice AI starting up …
+2026-12-19 20:21:06,655 [INFO] __main__: ============================================================
+2026-12-19 20:21:06,655 [INFO] __main__: Initialising database …
+2026-12-19 20:21:06,658 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 20:21:06,660 [INFO] db: Seeded 8 doctors
+2026-12-19 20:21:06,662 [INFO] db: Seeded 12 lab tests
+2026-12-19 20:21:06,691 [INFO] db: Seeded 5 patients
+2026-12-19 20:21:06,691 [INFO] __main__: Database ready
+2026-12-19 20:21:06,691 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-19 20:21:06,727 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 20:21:06,728 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 20:21:07,008 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-19 20:21:07,012 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 20:21:07,012 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-19 20:21:07,012 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-19 20:21:07,763 [INFO] __main__: STT ready
+2026-12-19 20:21:07,763 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 20:21:07,770 [INFO] __main__: Conversation engine ready
+2026-12-19 20:21:07,772 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-19 20:21:07,773 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-19 20:21:08,308 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-19 20:21:09,579 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-19 20:21:09,624 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:21:09,634 [INFO] elevenlabs_tts: ElevenLabs TTS warmup successful
+2026-12-19 20:21:10,160 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-19 20:21:10,197 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-19 20:21:10,281 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:21:10,534 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:21:10,895 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-19 20:21:12,241 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 20:21:12,243 [INFO] intent_classifier: Qwen intent classifier ready in 4.5s
+2026-12-19 20:21:24,941 [INFO] session_manager: Session created call_id=CALL-C8BAE0430359 phone=+916290923609 direction=inbound
+2026-12-19 20:21:31,507 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:21:46,228 [INFO] conversation_engine: [CALL-C8BAE0430359] intent=book_appointment text='আমি ডাক্তার দেখাতে চাই'
+2026-12-19 20:21:47,407 [INFO] conversation_engine: Gemini client initialised (gemini-2.0-flash)
+2026-12-19 20:21:47,871 [WARNING] conversation_engine: Gemini failed (404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).), trying Groq …
+2026-12-19 20:21:47,928 [INFO] conversation_engine: Groq client initialised (llama-3.3-70b-versatile)
+2026-12-19 20:21:48,322 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-19 20:21:48,323 [ERROR] conversation_engine: Groq also failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
+2026-12-19 20:21:48,325 [ERROR] conversation_engine: All LLMs unavailable — returning static fallback
+2026-12-19 20:21:48,338 [INFO] conversation_engine: [CALL-C8BAE0430359] reply generated in 2.11s
+2026-12-19 20:21:52,194 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:22:43,340 [INFO] conversation_engine: [CALL-C8BAE0430359] intent=greeting text='hhi'
+2026-12-19 20:22:44,480 [WARNING] conversation_engine: Gemini failed (404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).), trying Groq …
+2026-12-19 20:22:44,690 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-19 20:22:44,691 [ERROR] conversation_engine: Groq also failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
+2026-12-19 20:22:44,691 [ERROR] conversation_engine: All LLMs unavailable — returning static fallback
+2026-12-19 20:22:44,700 [INFO] conversation_engine: [CALL-C8BAE0430359] reply generated in 1.36s
+2026-12-19 20:22:51,155 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:28:07,806 [INFO] session_manager: Closing idle session CALL-C8BAE0430359
+2026-12-19 20:28:07,816 [INFO] session_manager: Session closed call_id=CALL-C8BAE0430359 status=completed duration=402s turns=5
+2026-12-19 20:28:07,817 [INFO] __main__: Cleanup: closed 1 idle sessions
+2026-12-19 20:30:05,670 [INFO] __main__: ============================================================
+2026-12-19 20:30:05,670 [INFO] __main__: ThinkLab Voice AI starting up …
+2026-12-19 20:30:05,670 [INFO] __main__: ============================================================
+2026-12-19 20:30:05,670 [INFO] __main__: Initialising database …
+2026-12-19 20:30:05,672 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 20:30:05,674 [INFO] db: Seeded 8 doctors
+2026-12-19 20:30:05,676 [INFO] db: Seeded 12 lab tests
+2026-12-19 20:30:05,701 [INFO] db: Seeded 5 patients
+2026-12-19 20:30:05,702 [INFO] __main__: Database ready
+2026-12-19 20:30:05,702 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-19 20:30:05,735 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 20:30:05,735 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 20:30:05,989 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-19 20:30:05,994 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 20:30:05,994 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-19 20:30:05,994 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-19 20:30:06,719 [INFO] __main__: STT ready
+2026-12-19 20:30:06,719 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 20:30:06,726 [INFO] __main__: Conversation engine ready
+2026-12-19 20:30:06,728 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-19 20:30:06,728 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-19 20:30:07,254 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-19 20:30:08,375 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-19 20:30:08,777 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:30:08,793 [INFO] elevenlabs_tts: ElevenLabs TTS warmup successful
+2026-12-19 20:30:08,871 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-19 20:30:08,892 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-19 20:30:09,050 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:30:09,209 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:30:09,779 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-19 20:30:11,785 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 20:30:11,786 [INFO] intent_classifier: Qwen intent classifier ready in 5.1s
+2026-12-19 20:30:33,928 [INFO] session_manager: Session created call_id=CALL-DFFE3E5E48A8 phone=+916290923609 direction=inbound
+2026-12-19 20:30:41,111 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:31:07,102 [INFO] conversation_engine: [CALL-DFFE3E5E48A8] intent=book_appointment text='আমি ডাক্তার দেখাতে চাই'
+2026-12-19 20:31:09,011 [INFO] conversation_engine: Gemini client initialised (gemini-2.0-flash)
+2026-12-19 20:31:09,011 [WARNING] conversation_engine: Gemini failed ('Client' object has no attribute 'start_chat'), trying Groq …
+2026-12-19 20:31:09,063 [INFO] conversation_engine: Groq client initialised (llama-3.3-70b-versatile)
+2026-12-19 20:31:10,025 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-19 20:31:10,027 [ERROR] conversation_engine: Groq also failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
+2026-12-19 20:31:10,027 [ERROR] conversation_engine: All LLMs unavailable — returning static fallback
+2026-12-19 20:31:10,038 [INFO] conversation_engine: [CALL-DFFE3E5E48A8] reply generated in 2.94s
+2026-12-19 20:31:13,850 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:37:01,063 [INFO] __main__: ============================================================
+2026-12-19 20:37:01,063 [INFO] __main__: ThinkLab Voice AI starting up …
+2026-12-19 20:37:01,063 [INFO] __main__: ============================================================
+2026-12-19 20:37:01,063 [INFO] __main__: Initialising database …
+2026-12-19 20:37:01,066 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 20:37:01,067 [INFO] db: Seeded 8 doctors
+2026-12-19 20:37:01,069 [INFO] db: Seeded 12 lab tests
+2026-12-19 20:37:01,091 [INFO] db: Seeded 5 patients
+2026-12-19 20:37:01,091 [INFO] __main__: Database ready
+2026-12-19 20:37:01,091 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-19 20:37:01,121 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 20:37:01,121 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 20:37:01,308 [INFO] rag_implement: Embedder loaded from local cache in 0.2s
+2026-12-19 20:37:01,312 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 20:37:01,312 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-19 20:37:01,312 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-19 20:37:02,038 [INFO] __main__: STT ready
+2026-12-19 20:37:02,038 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 20:37:02,045 [INFO] __main__: Conversation engine ready
+2026-12-19 20:37:02,046 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-19 20:37:02,046 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-19 20:37:02,587 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-19 20:37:03,856 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:37:03,863 [INFO] elevenlabs_tts: ElevenLabs TTS warmup successful
+2026-12-19 20:37:03,902 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-19 20:37:04,141 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-19 20:37:04,164 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-19 20:37:04,371 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:37:04,521 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 20:37:05,059 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-19 20:37:06,451 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 20:37:06,452 [INFO] intent_classifier: Qwen intent classifier ready in 4.4s
+2026-12-19 20:37:10,670 [INFO] session_manager: Session created call_id=CALL-2BA2D501C1BE phone=+916290923609 direction=inbound
+2026-12-19 20:37:14,795 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:37:30,060 [INFO] conversation_engine: [CALL-2BA2D501C1BE] intent=book_appointment text='আমি ডাক্তার দেখাতে চাই '
+2026-12-19 20:37:31,402 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-19 20:37:31,568 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 20:37:32,382 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 20:37:32,384 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-19 20:37:32,392 [INFO] conversation_engine: [CALL-2BA2D501C1BE] reply generated in 2.33s
+2026-12-19 20:37:34,993 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:37:53,387 [INFO] conversation_engine: [CALL-2BA2D501C1BE] intent=unknown text='heard '
+2026-12-19 20:37:53,497 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 20:37:54,198 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 20:37:54,201 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-19 20:37:54,213 [INFO] conversation_engine: [CALL-2BA2D501C1BE] reply generated in 2.22s
+2026-12-19 20:37:56,316 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:38:02,250 [INFO] conversation_engine: [CALL-2BA2D501C1BE] intent=unknown text='yes'
+2026-12-19 20:38:02,322 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 20:38:03,296 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 20:38:03,298 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-19 20:38:03,308 [INFO] conversation_engine: [CALL-2BA2D501C1BE] reply generated in 1.93s
+2026-12-19 20:38:07,616 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:38:23,254 [INFO] conversation_engine: [CALL-2BA2D501C1BE] intent=negative text='kal kar jonno chai '
+2026-12-19 20:38:23,351 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 20:38:24,197 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 20:38:24,215 [INFO] conversation_engine: [CALL-2BA2D501C1BE] reply generated in 0.96s
+2026-12-19 20:38:27,278 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:38:41,460 [INFO] conversation_engine: [CALL-2BA2D501C1BE] intent=unknown text='na bikal a '
+2026-12-19 20:38:42,354 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 20:38:43,270 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 20:38:43,274 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-19 20:38:43,284 [INFO] conversation_engine: [CALL-2BA2D501C1BE] reply generated in 2.63s
+2026-12-19 20:38:45,570 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:38:52,241 [INFO] conversation_engine: [CALL-2BA2D501C1BE] intent=unknown text='yes'
+2026-12-19 20:38:52,337 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 20:38:53,273 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 20:38:53,301 [INFO] conversation_engine: [CALL-2BA2D501C1BE] reply generated in 2.03s
+2026-12-19 20:38:55,464 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:39:05,400 [INFO] conversation_engine: [CALL-2BA2D501C1BE] intent=unknown text='debabrata '
+2026-12-19 20:39:05,483 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 20:39:06,753 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 20:39:06,756 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-19 20:39:06,767 [INFO] conversation_engine: [CALL-2BA2D501C1BE] reply generated in 2.26s
+2026-12-19 20:39:09,752 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:39:25,367 [INFO] conversation_engine: [CALL-2BA2D501C1BE] intent=unknown text='6290923609'
+2026-12-19 20:39:25,501 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 20:39:26,559 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 20:39:26,562 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-19 20:39:26,562 [INFO] conversation_engine: [CALL-2BA2D501C1BE] action=book_appointment success=False
+2026-12-19 20:39:26,572 [INFO] conversation_engine: [CALL-2BA2D501C1BE] reply generated in 2.10s
+2026-12-19 20:39:30,903 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 20:45:02,083 [INFO] session_manager: Closing idle session CALL-2BA2D501C1BE
+2026-12-19 20:45:02,094 [INFO] session_manager: Session closed call_id=CALL-2BA2D501C1BE status=completed duration=471s turns=17
+2026-12-19 20:45:02,094 [INFO] __main__: Cleanup: closed 1 idle sessions
+2026-12-19 22:15:29,609 [INFO] __main__: ============================================================
+2026-12-19 22:15:29,610 [INFO] __main__: ThinkLab Voice AI starting up …
+2026-12-19 22:15:29,610 [INFO] __main__: ============================================================
+2026-12-19 22:15:29,610 [INFO] __main__: Initialising database …
+2026-12-19 22:15:29,613 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 22:15:29,614 [INFO] db: Seeded 8 doctors
+2026-12-19 22:15:29,615 [INFO] db: Seeded 12 lab tests
+2026-12-19 22:15:29,640 [INFO] db: Seeded 5 patients
+2026-12-19 22:15:29,640 [INFO] __main__: Database ready
+2026-12-19 22:15:29,640 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-19 22:15:29,670 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 22:15:29,670 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 22:15:29,919 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-19 22:15:29,922 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 22:15:29,922 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-19 22:15:29,923 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-19 22:15:30,637 [INFO] __main__: STT ready
+2026-12-19 22:15:30,637 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 22:15:30,643 [INFO] __main__: Conversation engine ready
+2026-12-19 22:15:30,645 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-19 22:15:30,645 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-19 22:15:31,227 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-19 22:15:32,679 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-19 22:15:32,874 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-19 22:15:32,895 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-19 22:15:33,016 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 22:15:33,276 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-19 22:15:33,322 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 22:15:33,329 [INFO] elevenlabs_tts: ElevenLabs TTS warmup successful
+2026-12-19 22:15:33,718 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-19 22:15:34,868 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 22:15:34,870 [INFO] intent_classifier: Qwen intent classifier ready in 4.2s
+2026-12-19 22:15:50,023 [INFO] session_manager: Session created call_id=CALL-95D78B99EDD6 phone=+916290923609 direction=inbound
+2026-12-19 22:15:55,413 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 22:16:03,471 [INFO] conversation_engine: [CALL-95D78B99EDD6] intent=greeting text='hi'
+2026-12-19 22:16:05,316 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-19 22:16:05,341 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-19 22:16:06,445 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-19 22:16:06,448 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-19 22:16:06,462 [INFO] conversation_engine: [CALL-95D78B99EDD6] reply generated in 2.99s
+2026-12-19 22:16:11,089 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 22:21:30,672 [INFO] session_manager: Closing idle session CALL-95D78B99EDD6
+2026-12-19 22:21:30,681 [INFO] session_manager: Session closed call_id=CALL-95D78B99EDD6 status=completed duration=340s turns=3
+2026-12-19 22:21:30,682 [INFO] __main__: Cleanup: closed 1 idle sessions
+2026-12-19 23:10:44,816 [INFO] __main__: ============================================================
+2026-12-19 23:10:44,816 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-19 23:10:44,816 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-19 23:10:44,816 [INFO] __main__: ============================================================
+2026-12-19 23:10:45,217 [INFO] telephony: ThinkLab telephony server starting …
+2026-12-19 23:10:45,220 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 23:10:45,222 [INFO] db: Seeded 8 doctors
+2026-12-19 23:10:45,223 [INFO] db: Seeded 12 lab tests
+2026-12-19 23:10:45,244 [INFO] db: Seeded 5 patients
+2026-12-19 23:10:45,275 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 23:10:45,276 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 23:10:45,811 [INFO] rag_implement: Embedder loaded from local cache in 0.6s
+2026-12-19 23:10:45,816 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 23:10:45,816 [INFO] telephony: RAG ready: 15 chunks
+2026-12-19 23:10:46,711 [INFO] telephony: STT ready
+2026-12-19 23:10:46,711 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 23:10:46,712 [INFO] telephony: Conversation engine ready
+2026-12-19 23:10:46,795 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-19 23:10:46,795 [INFO] apscheduler.scheduler: Added job "_run_reminders" to job store "default"
+2026-12-19 23:10:46,795 [INFO] apscheduler.scheduler: Scheduler started
+2026-12-19 23:10:46,795 [INFO] telephony: APScheduler started — reminders every hour
+2026-12-19 23:10:46,795 [INFO] telephony: Telephony server ready on port 8000
+2026-12-19 23:10:51,206 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 23:10:51,207 [INFO] intent_classifier: Qwen intent classifier ready in 4.5s
+2026-12-19 23:11:46,808 [INFO] apscheduler.executors.default: Running job "_run_reminders (trigger: interval[1:00:00], next run at: 2026-12-20 00:11:46 IST)" (scheduled at 2026-12-19 23:11:46.794787+05:30)
+2026-12-19 23:11:46,809 [INFO] telephony: Scheduler: checking reminder appointments …
+2026-12-19 23:11:46,813 [INFO] telephony: Scheduler: no reminders due
+2026-12-19 23:11:46,813 [INFO] apscheduler.executors.default: Job "_run_reminders (trigger: interval[1:00:00], next run at: 2026-12-20 00:11:46 IST)" executed successfully
+2026-12-19 23:12:21,443 [INFO] telephony: Telephony server shutting down …
+2026-12-19 23:14:35,856 [INFO] __main__: ============================================================
+2026-12-19 23:14:35,856 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-19 23:14:35,856 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-19 23:14:35,856 [INFO] __main__: ============================================================
+2026-12-19 23:14:36,255 [INFO] telephony: ThinkLab telephony server starting …
+2026-12-19 23:14:36,258 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 23:14:36,259 [INFO] db: Seeded 8 doctors
+2026-12-19 23:14:36,260 [INFO] db: Seeded 12 lab tests
+2026-12-19 23:14:36,282 [INFO] db: Seeded 5 patients
+2026-12-19 23:14:36,309 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 23:14:36,309 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 23:14:36,584 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-19 23:14:36,588 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 23:14:36,588 [INFO] telephony: RAG ready: 15 chunks
+2026-12-19 23:14:37,339 [INFO] telephony: STT ready
+2026-12-19 23:14:37,339 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 23:14:37,340 [INFO] telephony: Conversation engine ready
+2026-12-19 23:14:37,399 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-19 23:14:37,399 [INFO] apscheduler.scheduler: Added job "_run_reminders" to job store "default"
+2026-12-19 23:14:37,399 [INFO] apscheduler.scheduler: Scheduler started
+2026-12-19 23:14:37,399 [INFO] telephony: APScheduler started — reminders every hour
+2026-12-19 23:14:37,399 [INFO] telephony: Telephony server ready on port 8000
+2026-12-19 23:14:41,755 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 23:14:41,756 [INFO] intent_classifier: Qwen intent classifier ready in 4.4s
+2026-12-19 23:15:37,405 [INFO] apscheduler.executors.default: Running job "_run_reminders (trigger: interval[1:00:00], next run at: 2026-12-20 00:15:37 IST)" (scheduled at 2026-12-19 23:15:37.398583+05:30)
+2026-12-19 23:15:37,406 [INFO] telephony: Scheduler: checking reminder appointments …
+2026-12-19 23:15:37,410 [INFO] telephony: Scheduler: no reminders due
+2026-12-19 23:15:37,410 [INFO] apscheduler.executors.default: Job "_run_reminders (trigger: interval[1:00:00], next run at: 2026-12-20 00:15:37 IST)" executed successfully
+2026-12-19 23:23:21,241 [INFO] telephony: INBOUND CallSid= From= To= Status=
+2026-12-19 23:23:21,261 [INFO] session_manager: Session created call_id=CALL-952A199C3975 phone= direction=inbound
+2026-12-19 23:23:21,454 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-19 23:23:26,108 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-19 23:23:26,283 [INFO] telephony: [CALL-952A199C3975] Session bootstrapped patient= audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_e0e7db8688.mp3
+2026-12-19 23:24:48,160 [INFO] telephony: Telephony server shutting down …
+2026-12-19 23:25:07,010 [INFO] __main__: ============================================================
+2026-12-19 23:25:07,010 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-19 23:25:07,010 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.devhttps://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-19 23:25:07,011 [INFO] __main__: ============================================================
+2026-12-19 23:25:07,429 [INFO] telephony: ThinkLab telephony server starting …
+2026-12-19 23:25:07,432 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 23:25:07,434 [INFO] db: Seeded 8 doctors
+2026-12-19 23:25:07,436 [INFO] db: Seeded 12 lab tests
+2026-12-19 23:25:07,436 [WARNING] telephony: Seed thinklab_demo/data/patient.json failed: UNIQUE constraint failed: patients.id
+2026-12-19 23:25:07,469 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 23:25:07,469 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 23:25:07,739 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-19 23:25:07,743 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 23:25:07,743 [INFO] telephony: RAG ready: 15 chunks
+2026-12-19 23:25:08,581 [INFO] telephony: STT ready
+2026-12-19 23:25:08,582 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 23:25:08,583 [INFO] telephony: Conversation engine ready
+2026-12-19 23:25:08,645 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-19 23:25:08,645 [INFO] apscheduler.scheduler: Added job "_run_reminders" to job store "default"
+2026-12-19 23:25:08,645 [INFO] apscheduler.scheduler: Scheduler started
+2026-12-19 23:25:08,645 [INFO] telephony: APScheduler started — reminders every hour
+2026-12-19 23:25:08,645 [INFO] telephony: Telephony server ready on port 8000
+2026-12-19 23:25:13,083 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 23:25:13,087 [INFO] intent_classifier: Qwen intent classifier ready in 4.5s
+2026-12-19 23:26:08,650 [INFO] apscheduler.executors.default: Running job "_run_reminders (trigger: interval[1:00:00], next run at: 2026-12-20 00:26:08 IST)" (scheduled at 2026-12-19 23:26:08.644777+05:30)
+2026-12-19 23:26:08,650 [INFO] telephony: Scheduler: checking reminder appointments …
+2026-12-19 23:26:08,654 [INFO] telephony: Scheduler: no reminders due
+2026-12-19 23:26:08,655 [INFO] apscheduler.executors.default: Job "_run_reminders (trigger: interval[1:00:00], next run at: 2026-12-20 00:26:08 IST)" executed successfully
+2026-12-19 23:26:24,833 [INFO] telephony: Telephony server shutting down …
+2026-12-19 23:26:36,811 [INFO] __main__: ============================================================
+2026-12-19 23:26:36,811 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-19 23:26:36,811 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.devhttps://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-19 23:26:36,811 [INFO] __main__: ============================================================
+2026-12-19 23:26:37,209 [INFO] telephony: ThinkLab telephony server starting …
+2026-12-19 23:26:37,212 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 23:26:37,214 [INFO] db: Seeded 8 doctors
+2026-12-19 23:26:37,215 [INFO] db: Seeded 12 lab tests
+2026-12-19 23:26:37,216 [WARNING] telephony: Seed thinklab_demo/data/patient.json failed: UNIQUE constraint failed: patients.id
+2026-12-19 23:26:37,242 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 23:26:37,242 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 23:26:37,490 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-19 23:26:37,494 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 23:26:37,494 [INFO] telephony: RAG ready: 15 chunks
+2026-12-19 23:26:38,227 [INFO] telephony: STT ready
+2026-12-19 23:26:38,227 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 23:26:38,227 [INFO] telephony: Conversation engine ready
+2026-12-19 23:26:38,286 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-19 23:26:38,286 [INFO] apscheduler.scheduler: Added job "_run_reminders" to job store "default"
+2026-12-19 23:26:38,286 [INFO] apscheduler.scheduler: Scheduler started
+2026-12-19 23:26:38,286 [INFO] telephony: APScheduler started — reminders every hour
+2026-12-19 23:26:38,286 [INFO] telephony: Telephony server ready on port 8000
+2026-12-19 23:26:42,199 [WARNING] intent_classifier: LoRA adapter not found at outputs/checkpoint-500 — using base Qwen
+2026-12-19 23:26:42,201 [INFO] intent_classifier: Qwen intent classifier ready in 4.0s
+2026-12-19 23:27:38,286 [INFO] apscheduler.executors.default: Running job "_run_reminders (trigger: interval[1:00:00], next run at: 2026-12-20 00:27:38 IST)" (scheduled at 2026-12-19 23:27:38.285937+05:30)
+2026-12-19 23:27:38,287 [INFO] telephony: Scheduler: checking reminder appointments …
+2026-12-19 23:27:38,291 [INFO] telephony: Scheduler: no reminders due
+2026-12-19 23:27:38,291 [INFO] apscheduler.executors.default: Job "_run_reminders (trigger: interval[1:00:00], next run at: 2026-12-20 00:27:38 IST)" executed successfully
+2026-12-19 23:29:26,218 [INFO] telephony: Telephony server shutting down …
+2026-12-19 23:29:58,175 [INFO] __main__: ============================================================
+2026-12-19 23:29:58,175 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-19 23:29:58,175 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.devhttps://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-19 23:29:58,175 [INFO] __main__: ============================================================
+2026-12-19 23:29:58,718 [INFO] telephony: ThinkLab telephony server starting …
+2026-12-19 23:29:58,721 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-19 23:29:58,723 [INFO] db: Seeded 8 doctors
+2026-12-19 23:29:58,724 [INFO] db: Seeded 12 lab tests
+2026-12-19 23:29:58,725 [WARNING] telephony: Seed thinklab_demo/data/patient.json failed: UNIQUE constraint failed: patients.id
+2026-12-19 23:29:58,752 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-19 23:29:58,752 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-19 23:29:58,984 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-19 23:29:58,988 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-19 23:29:58,988 [INFO] telephony: RAG ready: 15 chunks
+2026-12-19 23:29:59,788 [INFO] telephony: STT ready
+2026-12-19 23:29:59,789 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-19 23:29:59,789 [INFO] telephony: Conversation engine ready
+2026-12-19 23:29:59,864 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-19 23:29:59,865 [INFO] apscheduler.scheduler: Added job "_run_reminders" to job store "default"
+2026-12-19 23:29:59,865 [INFO] apscheduler.scheduler: Scheduler started
+2026-12-19 23:29:59,865 [INFO] telephony: APScheduler started — reminders every hour
+2026-12-19 23:29:59,865 [INFO] telephony: Telephony server ready on port 8000
+2026-12-19 23:30:04,063 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-19 23:30:04,065 [INFO] intent_classifier: Qwen intent classifier ready in 4.3s
+2026-12-19 23:30:59,870 [INFO] apscheduler.executors.default: Running job "_run_reminders (trigger: interval[1:00:00], next run at: 2026-12-20 00:30:59 IST)" (scheduled at 2026-12-19 23:30:59.864142+05:30)
+2026-12-19 23:30:59,871 [INFO] telephony: Scheduler: checking reminder appointments …
+2026-12-19 23:30:59,876 [INFO] telephony: Scheduler: no reminders due
+2026-12-19 23:30:59,877 [INFO] apscheduler.executors.default: Job "_run_reminders (trigger: interval[1:00:00], next run at: 2026-12-20 00:30:59 IST)" executed successfully
+2026-12-19 23:40:27,065 [INFO] exotel: Exotel outbound call → +916290923609 via https://enunciatively-untombed-rachell.ngrok-free.devhttps://enunciatively-untombed-rachell.ngrok-free.dev/webhook/exotel/outbound-flow
+2026-12-19 23:40:27,479 [INFO] httpx: HTTP Request: POST https://api.exotel.com/v1/Accounts/webingoinfotechsoutionsllp1/Calls/connect.json "HTTP/1.1 403 Forbidden"
+2026-12-19 23:40:27,480 [ERROR] exotel: Exotel make_call failed 403: {"RestException":{"Status":403,"Message":"Forbidden to make an ISD call"}}
+2026-12-19 23:56:55,414 [INFO] telephony: Telephony server shutting down …
+2026-12-20 00:40:18,612 [INFO] __main__: ============================================================
+2026-12-20 00:40:18,613 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-20 00:40:18,613 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-20 00:40:18,613 [INFO] __main__: ============================================================
+2026-12-20 00:40:19,027 [INFO] telephony: ThinkLab telephony server starting (provider=twilio) …
+2026-12-20 00:40:19,030 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 00:40:19,031 [INFO] db: Seeded 8 doctors
+2026-12-20 00:40:19,032 [INFO] db: Seeded 12 lab tests
+2026-12-20 00:40:19,068 [INFO] db: Seeded 6 patients
+2026-12-20 00:40:19,101 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 00:40:19,101 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 00:40:19,622 [INFO] rag_implement: Embedder loaded from local cache in 0.6s
+2026-12-20 00:40:19,630 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-20 00:40:19,630 [INFO] telephony: RAG ready: 15 chunks
+2026-12-20 00:40:20,511 [INFO] telephony: STT ready
+2026-12-20 00:40:20,511 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 00:40:20,512 [INFO] telephony: Conversation engine ready
+2026-12-20 00:40:20,543 [INFO] phone_call_service: Reminder engine started — polling every 60s for bookings starting in ~60 minutes
+2026-12-20 00:40:20,544 [INFO] telephony: Telephony server ready on port 8000
+2026-12-20 00:40:54,253 [WARNING] huggingface_hub.utils._http: '(ReadTimeoutError("HTTPSConnectionPool(host='huggingface.co', port=443): Read timed out. (read timeout=10)"), '(Request ID: be3a82e4-8e1f-4197-af8c-4fbd5bd86fa6)')' thrown while requesting HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/generation_config.json
+2026-12-20 00:40:54,255 [WARNING] huggingface_hub.utils._http: Retrying in 1s [Retry 1/5].
+2026-12-20 00:41:01,772 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 00:41:01,773 [INFO] intent_classifier: Qwen intent classifier ready in 41.3s
+2026-12-20 00:45:14,017 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 400 Bad Request"
+2026-12-20 00:45:14,018 [ERROR] phone_call_service: Twilio call refused (HTTP 400): {"code":0,"message":"Invalid or disallowed parameters provided - trial accounts have limited parameter access, upgrade your account to unlock full functionality","more_info":"https://www.twilio.com/docs/errors/0","status":400}
+2026-12-20 00:59:40,967 [INFO] __main__: ============================================================
+2026-12-20 00:59:40,968 [INFO] __main__: ThinkLab Voice AI — DEMO MODE starting …
+2026-12-20 00:59:40,968 [INFO] __main__: ============================================================
+2026-12-20 00:59:40,968 [INFO] __main__: Initialising database …
+2026-12-20 00:59:40,970 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 00:59:40,972 [INFO] db: Seeded 8 doctors
+2026-12-20 00:59:40,974 [INFO] db: Seeded 12 lab tests
+2026-12-20 00:59:41,018 [INFO] db: Seeded 6 patients
+2026-12-20 00:59:41,018 [INFO] __main__: Database ready
+2026-12-20 00:59:41,018 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-20 00:59:41,045 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 00:59:41,045 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 00:59:41,665 [INFO] rag_implement: Embedder loaded from local cache in 0.6s
+2026-12-20 00:59:41,671 [INFO] rag_implement: Loaded 15 embeddings from legacy cache
+2026-12-20 00:59:41,671 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-20 00:59:41,671 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-20 00:59:42,544 [INFO] __main__: STT ready
+2026-12-20 00:59:42,544 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 00:59:42,550 [INFO] __main__: Conversation engine ready
+2026-12-20 00:59:42,552 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-20 00:59:42,553 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-20 00:59:43,100 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-20 00:59:44,464 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-20 00:59:44,483 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-20 01:00:09,319 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 01:00:09,472 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 01:00:09,474 [INFO] elevenlabs_tts: ElevenLabs TTS warmup successful
+2026-12-20 01:00:09,772 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 01:00:10,210 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-20 01:00:10,771 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-20 01:00:15,552 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 01:00:15,554 [INFO] intent_classifier: Qwen intent classifier ready in 33.0s
+2026-12-20 01:00:21,455 [INFO] session_manager: Session created call_id=CALL-7AA6B20472C0 phone=+916290923609 direction=inbound
+2026-12-20 01:00:21,459 [INFO] session_manager: [CALL-7AA6B20472C0] patient attached id=PAT006
+2026-12-20 01:00:25,322 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 01:00:40,771 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-20 01:00:40,771 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 01:00:45,087 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 400 Bad Request"
+2026-12-20 01:00:45,089 [WARNING] conversation_engine: Summary generation failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}
+2026-12-20 01:00:45,097 [INFO] session_manager: Session closed call_id=CALL-7AA6B20472C0 status=completed duration=23s turns=1
+2026-12-20 01:00:50,451 [INFO] rag_implement: Hot-reloading knowledge base from thinklab_demo/data/thinklab_knowledge.json
+2026-12-20 01:00:50,453 [INFO] rag_implement: Building embeddings for 15 KB chunks …
+2026-12-20 01:00:51,252 [INFO] rag_implement: Embeddings built in 0.8s (15×384)
+2026-12-20 01:00:51,258 [INFO] rag_implement: Embeddings saved to storage/embeddings/thinklab_embeddings.pt
+2026-12-20 01:00:51,258 [INFO] rag_implement: Knowledge base reloaded (15 chunks)
+2026-12-20 01:06:28,808 [INFO] __main__: ============================================================
+2026-12-20 01:06:28,809 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-20 01:06:28,809 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-20 01:06:28,809 [INFO] __main__: ============================================================
+2026-12-20 01:06:29,207 [INFO] telephony: ThinkLab telephony server starting (provider=twilio) …
+2026-12-20 01:06:29,210 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 01:06:29,211 [INFO] db: Seeded 8 doctors
+2026-12-20 01:06:29,212 [INFO] db: Seeded 12 lab tests
+2026-12-20 01:06:29,247 [INFO] db: Seeded 6 patients
+2026-12-20 01:06:29,277 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 01:06:29,277 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 01:06:29,612 [INFO] rag_implement: Embedder loaded from local cache in 0.4s
+2026-12-20 01:06:29,617 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-20 01:06:29,617 [INFO] telephony: RAG ready: 15 chunks
+2026-12-20 01:06:30,471 [INFO] telephony: STT ready
+2026-12-20 01:06:30,471 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 01:06:30,472 [INFO] telephony: Conversation engine ready
+2026-12-20 01:06:30,501 [INFO] phone_call_service: Reminder engine started — polling every 60s for bookings starting in ~60 minutes
+2026-12-20 01:06:30,503 [INFO] telephony: Telephony server ready on port 8000
+2026-12-20 01:06:34,941 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 01:06:34,943 [INFO] intent_classifier: Qwen intent classifier ready in 4.5s
+2026-12-20 01:09:46,565 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-20 01:09:46,567 [INFO] phone_call_service: Twilio call placed SID=CAee80341d2cb80d05c59eddfc67b8edae → +916290923609
+2026-12-20 01:09:57,506 [INFO] telephony: OUTBOUND-FLOW sid=CAee80341d2cb80d05c59eddfc67b8edae from=+17372508034 to=+916290923609 status=in-progress
+2026-12-20 01:09:57,518 [INFO] session_manager: Session created call_id=CALL-912EA19C7F48 phone=+916290923609 direction=outbound
+2026-12-20 01:09:57,524 [INFO] session_manager: [CALL-912EA19C7F48] patient attached id=PAT006
+2026-12-20 01:09:57,664 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-20 01:10:01,779 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 01:10:01,975 [INFO] telephony: [CALL-912EA19C7F48] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_476b7c111b.mp3
+2026-12-20 01:13:05,169 [INFO] telephony: Telephony server shut down.
+2026-12-20 09:41:14,465 [INFO] __main__: ============================================================
+2026-12-20 09:41:14,466 [INFO] __main__: ThinkLab Voice AI — DEMO MODE starting …
+2026-12-20 09:41:14,466 [INFO] __main__: ============================================================
+2026-12-20 09:41:14,466 [INFO] __main__: Initialising database …
+2026-12-20 09:41:14,470 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 09:41:14,471 [INFO] db: Seeded 8 doctors
+2026-12-20 09:41:14,473 [INFO] db: Seeded 12 lab tests
+2026-12-20 09:41:14,508 [INFO] db: Seeded 6 patients
+2026-12-20 09:41:14,509 [INFO] __main__: Database ready
+2026-12-20 09:41:14,509 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-20 09:41:14,541 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 09:41:14,541 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 09:41:15,328 [INFO] rag_implement: Embedder loaded from local cache in 0.8s
+2026-12-20 09:41:15,335 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-20 09:41:15,335 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-20 09:41:15,335 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-20 09:41:16,261 [INFO] __main__: STT ready
+2026-12-20 09:41:16,261 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 09:41:16,268 [INFO] __main__: Conversation engine ready
+2026-12-20 09:41:16,270 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-20 09:41:16,271 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-20 09:41:16,834 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-20 09:41:18,053 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-20 09:41:18,639 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-20 09:41:18,663 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-20 09:41:18,708 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 09:41:18,713 [INFO] elevenlabs_tts: ElevenLabs TTS warmup successful
+2026-12-20 09:41:18,779 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 09:41:18,969 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 09:41:19,448 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-20 09:41:21,411 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 09:41:21,412 [INFO] intent_classifier: Qwen intent classifier ready in 5.2s
+2026-12-20 09:44:36,507 [INFO] __main__: ============================================================
+2026-12-20 09:44:36,508 [INFO] __main__: ThinkLab Voice AI — DEMO MODE starting …
+2026-12-20 09:44:36,508 [INFO] __main__: ============================================================
+2026-12-20 09:44:36,508 [INFO] __main__: Initialising database …
+2026-12-20 09:44:36,510 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 09:44:36,512 [INFO] db: Seeded 8 doctors
+2026-12-20 09:44:36,513 [INFO] db: Seeded 12 lab tests
+2026-12-20 09:44:36,544 [INFO] db: Seeded 6 patients
+2026-12-20 09:44:36,544 [INFO] __main__: Database ready
+2026-12-20 09:44:36,544 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-20 09:44:36,572 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 09:44:36,573 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 09:44:36,839 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-20 09:44:36,843 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-20 09:44:36,843 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-20 09:44:36,843 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-20 09:44:37,680 [INFO] __main__: STT ready
+2026-12-20 09:44:37,680 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 09:44:37,687 [INFO] __main__: Conversation engine ready
+2026-12-20 09:44:37,689 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-20 09:44:37,689 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-20 09:44:38,228 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-20 09:44:39,247 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 09:44:39,253 [INFO] elevenlabs_tts: ElevenLabs TTS warmup successful
+2026-12-20 09:44:39,502 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-20 09:44:39,835 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-20 09:44:39,857 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-20 09:44:40,013 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 09:44:40,158 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 09:44:40,695 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-20 09:44:42,416 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 09:44:42,417 [INFO] intent_classifier: Qwen intent classifier ready in 4.7s
+2026-12-20 09:52:55,799 [INFO] __main__: ============================================================
+2026-12-20 09:52:55,802 [INFO] __main__: ThinkLab Voice AI — DEMO MODE starting …
+2026-12-20 09:52:55,802 [INFO] __main__: ============================================================
+2026-12-20 09:52:55,802 [INFO] __main__: Initialising database …
+2026-12-20 09:52:55,805 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 09:52:55,807 [INFO] db: Seeded 8 doctors
+2026-12-20 09:52:55,808 [INFO] db: Seeded 12 lab tests
+2026-12-20 09:52:55,850 [INFO] db: Seeded 6 patients
+2026-12-20 09:52:55,850 [INFO] __main__: Database ready
+2026-12-20 09:52:55,850 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-20 09:52:55,881 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 09:52:55,882 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 09:52:56,250 [INFO] rag_implement: Embedder loaded from local cache in 0.4s
+2026-12-20 09:52:56,255 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-20 09:52:56,255 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-20 09:52:56,255 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-20 09:52:57,144 [INFO] __main__: STT ready
+2026-12-20 09:52:57,144 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 09:52:57,152 [INFO] __main__: Conversation engine ready
+2026-12-20 09:52:57,153 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-20 09:52:57,153 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-20 09:52:57,289 [ERROR] elevenlabs_tts: ElevenLabs client init failed: 'pydantic.v1'
+2026-12-20 09:52:57,289 [WARNING] elevenlabs_tts: ElevenLabs TTS warmup failed: 'pydantic.v1'
+2026-12-20 09:52:57,529 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-20 09:52:57,553 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 09:52:57,553 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-20 09:52:58,246 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-20 09:53:01,733 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 09:53:01,734 [INFO] intent_classifier: Qwen intent classifier ready in 4.6s
+2026-12-20 09:58:57,590 [INFO] __main__: ============================================================
+2026-12-20 09:58:57,592 [INFO] __main__: ThinkLab Voice AI — DEMO MODE starting …
+2026-12-20 09:58:57,592 [INFO] __main__: ============================================================
+2026-12-20 09:58:57,592 [INFO] __main__: Initialising database …
+2026-12-20 09:58:57,595 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 09:58:57,597 [INFO] db: Seeded 8 doctors
+2026-12-20 09:58:57,598 [INFO] db: Seeded 12 lab tests
+2026-12-20 09:58:57,626 [INFO] db: Seeded 6 patients
+2026-12-20 09:58:57,626 [INFO] __main__: Database ready
+2026-12-20 09:58:57,626 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-20 09:58:57,656 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 09:58:57,656 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 09:58:57,912 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-20 09:58:57,915 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-20 09:58:57,915 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-20 09:58:57,915 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-20 09:58:58,668 [INFO] __main__: STT ready
+2026-12-20 09:58:58,668 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 09:58:58,675 [INFO] __main__: Conversation engine ready
+2026-12-20 09:58:58,677 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-20 09:58:58,677 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-20 09:58:58,886 [ERROR] elevenlabs_tts: ElevenLabs client init failed: 'pydantic.v1'
+2026-12-20 09:58:58,907 [WARNING] elevenlabs_tts: ElevenLabs TTS warmup failed: 'pydantic.v1'
+2026-12-20 09:58:59,055 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 09:58:59,167 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-20 09:58:59,186 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-20 09:58:59,857 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-20 09:59:03,418 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 09:59:03,420 [INFO] intent_classifier: Qwen intent classifier ready in 4.8s
+2026-12-20 09:59:28,857 [INFO] session_manager: Session created call_id=CALL-30C3F36769EF phone=+916290923609 direction=inbound
+2026-12-20 09:59:28,862 [INFO] session_manager: [CALL-30C3F36769EF] patient attached id=PAT006
+2026-12-20 09:59:29,016 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-20 09:59:32,944 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:04:58,705 [INFO] session_manager: Closing idle session CALL-30C3F36769EF
+2026-12-20 10:04:58,724 [INFO] session_manager: Session closed call_id=CALL-30C3F36769EF status=completed duration=329s turns=1
+2026-12-20 10:04:58,725 [INFO] __main__: Cleanup: closed 1 idle sessions
+2026-12-20 10:17:13,562 [INFO] telephony: ThinkLab telephony server starting (provider=twilio) …
+2026-12-20 10:17:13,565 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 10:17:13,566 [INFO] db: Seeded 8 doctors
+2026-12-20 10:17:13,567 [INFO] db: Seeded 12 lab tests
+2026-12-20 10:17:13,593 [INFO] db: Seeded 6 patients
+2026-12-20 10:17:13,620 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 10:17:13,620 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 10:17:13,946 [INFO] rag_implement: Embedder loaded from local cache in 0.4s
+2026-12-20 10:17:13,956 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-20 10:17:13,956 [INFO] telephony: RAG ready: 15 chunks
+2026-12-20 10:17:14,575 [INFO] telephony: STT ready
+2026-12-20 10:17:14,575 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 10:17:14,576 [INFO] telephony: Conversation engine ready
+2026-12-20 10:17:14,605 [INFO] phone_call_service: Reminder engine started — polling every 60s for bookings starting in ~60 minutes
+2026-12-20 10:17:14,605 [INFO] telephony: Telephony server ready on port 8000
+2026-12-20 10:17:14,607 [INFO] telephony: Telephony server shut down.
+2026-12-20 10:21:19,587 [INFO] telephony: ThinkLab telephony server starting (provider=twilio) …
+2026-12-20 10:21:19,590 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 10:21:19,590 [INFO] db: Seeded 8 doctors
+2026-12-20 10:21:19,591 [INFO] db: Seeded 12 lab tests
+2026-12-20 10:21:19,611 [INFO] db: Seeded 6 patients
+2026-12-20 10:21:19,624 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 10:21:19,624 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 10:21:19,804 [INFO] rag_implement: Embedder loaded from local cache in 0.2s
+2026-12-20 10:21:19,808 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-20 10:21:19,808 [INFO] telephony: RAG ready: 15 chunks
+2026-12-20 10:21:20,192 [INFO] telephony: STT ready
+2026-12-20 10:21:20,192 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 10:21:20,192 [INFO] telephony: Conversation engine ready
+2026-12-20 10:21:20,215 [INFO] phone_call_service: Reminder engine started — polling every 60s for bookings starting in ~60 minutes
+2026-12-20 10:21:20,215 [INFO] telephony: Telephony server ready on port 8000
+2026-12-20 10:21:24,209 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 10:21:24,211 [INFO] intent_classifier: Qwen intent classifier ready in 4.0s
+2026-12-20 10:25:05,862 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-20 10:25:05,864 [INFO] phone_call_service: Twilio call placed SID=CAd7275e6feca81cf9eeea08930c0dfcf2 → +916290923609
+2026-12-20 10:25:21,800 [INFO] telephony: OUTBOUND-FLOW sid=CAd7275e6feca81cf9eeea08930c0dfcf2 from=+17372508034 to=+916290923609 status=in-progress
+2026-12-20 10:25:21,807 [INFO] session_manager: Session created call_id=CALL-29F58F5B033F phone=+916290923609 direction=outbound
+2026-12-20 10:25:21,810 [INFO] session_manager: [CALL-29F58F5B033F] patient attached id=PAT006
+2026-12-20 10:25:21,894 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-20 10:25:25,615 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:25:25,746 [INFO] telephony: [CALL-29F58F5B033F] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_dd14214f94.mp3
+2026-12-20 10:31:20,240 [INFO] session_manager: Closing idle session CALL-29F58F5B033F
+2026-12-20 10:31:20,251 [INFO] session_manager: Session closed call_id=CALL-29F58F5B033F status=completed duration=358s turns=1
+2026-12-20 10:31:20,251 [INFO] telephony: Cleanup: closed 1 idle sessions
+2026-12-20 10:40:36,038 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-20 10:40:36,040 [INFO] phone_call_service: Twilio call placed SID=CA1536d077d7fa8c10aa0404f3befd438b → +916290923609
+2026-12-20 10:40:48,676 [INFO] telephony: OUTBOUND-FLOW sid=CA1536d077d7fa8c10aa0404f3befd438b from=+17372508034 to=+916290923609 status=in-progress
+2026-12-20 10:40:48,689 [INFO] session_manager: Session created call_id=CALL-8DBCCCBF31E8 phone=+916290923609 direction=outbound
+2026-12-20 10:40:48,694 [INFO] session_manager: [CALL-8DBCCCBF31E8] patient attached id=PAT006
+2026-12-20 10:40:52,245 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:40:52,372 [INFO] telephony: [CALL-8DBCCCBF31E8] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_20df8b8c14.mp3
+2026-12-20 10:46:20,309 [INFO] session_manager: Closing idle session CALL-8DBCCCBF31E8
+2026-12-20 10:46:20,325 [INFO] session_manager: Session closed call_id=CALL-8DBCCCBF31E8 status=completed duration=331s turns=1
+2026-12-20 10:46:20,326 [INFO] telephony: Cleanup: closed 1 idle sessions
+2026-12-20 10:46:59,826 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-20 10:47:04,266 [INFO] __main__: ============================================================
+2026-12-20 10:47:04,266 [INFO] __main__: ThinkLab Voice AI — DEMO MODE starting …
+2026-12-20 10:47:04,266 [INFO] __main__: ============================================================
+2026-12-20 10:47:04,266 [INFO] __main__: Initialising database …
+2026-12-20 10:47:04,269 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 10:47:04,270 [INFO] db: Seeded 8 doctors
+2026-12-20 10:47:04,272 [INFO] db: Seeded 12 lab tests
+2026-12-20 10:47:04,298 [INFO] db: Seeded 6 patients
+2026-12-20 10:47:04,298 [INFO] __main__: Database ready
+2026-12-20 10:47:04,298 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-20 10:47:04,325 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 10:47:04,326 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 10:47:04,651 [INFO] rag_implement: Embedder loaded from local cache in 0.4s
+2026-12-20 10:47:04,657 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-20 10:47:04,657 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-20 10:47:04,657 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-20 10:47:05,832 [INFO] __main__: STT ready
+2026-12-20 10:47:05,832 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 10:47:05,836 [INFO] __main__: Conversation engine ready
+2026-12-20 10:47:05,837 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-20 10:47:05,837 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-20 10:47:05,919 [ERROR] elevenlabs_tts: ElevenLabs client init failed: 'pydantic.v1'
+2026-12-20 10:47:05,919 [WARNING] elevenlabs_tts: ElevenLabs TTS warmup failed: 'pydantic.v1'
+2026-12-20 10:47:06,224 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 10:47:06,879 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-20 10:47:10,633 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 10:47:10,635 [INFO] intent_classifier: Qwen intent classifier ready in 4.8s
+2026-12-20 10:48:35,341 [INFO] telephony: Telephony server shut down.
+2026-12-20 10:48:58,599 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-20 10:49:00,842 [INFO] __main__: ============================================================
+2026-12-20 10:49:00,843 [INFO] __main__: ThinkLab Voice AI — DEMO MODE starting …
+2026-12-20 10:49:00,843 [INFO] __main__: ============================================================
+2026-12-20 10:49:00,843 [INFO] __main__: Initialising database …
+2026-12-20 10:49:00,844 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 10:49:00,845 [INFO] db: Seeded 8 doctors
+2026-12-20 10:49:00,845 [INFO] db: Seeded 12 lab tests
+2026-12-20 10:49:00,866 [INFO] db: Seeded 6 patients
+2026-12-20 10:49:00,866 [INFO] __main__: Database ready
+2026-12-20 10:49:00,867 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-20 10:49:00,880 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 10:49:00,880 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 10:49:01,001 [INFO] rag_implement: Embedder loaded from local cache in 0.1s
+2026-12-20 10:49:01,004 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-20 10:49:01,004 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-20 10:49:01,004 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-20 10:49:01,375 [INFO] __main__: STT ready
+2026-12-20 10:49:01,375 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 10:49:01,378 [INFO] __main__: Conversation engine ready
+2026-12-20 10:49:01,379 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-20 10:49:01,379 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-20 10:49:01,444 [ERROR] elevenlabs_tts: ElevenLabs client init failed: 'pydantic.v1'
+2026-12-20 10:49:01,445 [WARNING] elevenlabs_tts: ElevenLabs TTS warmup failed: 'pydantic.v1'
+2026-12-20 10:49:01,562 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-20 10:49:01,573 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-20 10:49:01,752 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 10:49:01,885 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 10:49:02,460 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-20 10:49:04,406 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 10:49:04,407 [INFO] intent_classifier: Qwen intent classifier ready in 3.0s
+2026-12-20 10:49:08,750 [INFO] session_manager: Session created call_id=CALL-22400A45E7DF phone=+916290923609 direction=inbound
+2026-12-20 10:49:08,753 [INFO] session_manager: [CALL-22400A45E7DF] patient attached id=PAT006
+2026-12-20 10:49:08,845 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-20 10:49:12,045 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:49:39,284 [INFO] session_manager: Session created call_id=CALL-1E996AE643C4 phone=+919876543210 direction=inbound
+2026-12-20 10:49:42,868 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:50:06,195 [INFO] session_manager: Session created call_id=CALL-04889986C1E7 phone=+919876543210 direction=inbound
+2026-12-20 10:50:10,932 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:50:27,129 [INFO] conversation_engine: [CALL-04889986C1E7] intent=unknown text='amer doctor dakhata chai '
+2026-12-20 10:50:28,184 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-20 10:50:28,290 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 10:50:28,595 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 400 Bad Request"
+2026-12-20 10:50:28,597 [WARNING] conversation_engine: Gemini failed (400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}), trying Groq …
+2026-12-20 10:50:28,637 [INFO] conversation_engine: Groq client initialised (qwen/qwen3.8-27b)
+2026-12-20 10:50:28,944 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-20 10:50:28,946 [ERROR] conversation_engine: Groq also failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-12-20 10:50:28,948 [ERROR] conversation_engine: All LLMs unavailable — returning static fallback
+2026-12-20 10:50:28,956 [INFO] conversation_engine: [CALL-04889986C1E7] reply generated in 2.77s
+2026-12-20 10:50:31,627 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:50:45,183 [INFO] conversation_engine: [CALL-04889986C1E7] intent=greeting text='ami doctor dakhata chai'
+2026-12-20 10:50:45,265 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 10:50:45,508 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 400 Bad Request"
+2026-12-20 10:50:45,508 [WARNING] conversation_engine: Gemini failed (400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}), trying Groq …
+2026-12-20 10:50:45,678 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-12-20 10:50:45,678 [ERROR] conversation_engine: Groq also failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-12-20 10:50:45,678 [ERROR] conversation_engine: All LLMs unavailable — returning static fallback
+2026-12-20 10:50:45,688 [INFO] conversation_engine: [CALL-04889986C1E7] reply generated in 1.00s
+2026-12-20 10:50:48,465 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:55:03,688 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-20 10:55:06,442 [INFO] __main__: ============================================================
+2026-12-20 10:55:06,442 [INFO] __main__: ThinkLab Voice AI — DEMO MODE starting …
+2026-12-20 10:55:06,442 [INFO] __main__: ============================================================
+2026-12-20 10:55:06,442 [INFO] __main__: Initialising database …
+2026-12-20 10:55:06,444 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 10:55:06,445 [INFO] db: Seeded 8 doctors
+2026-12-20 10:55:06,445 [INFO] db: Seeded 12 lab tests
+2026-12-20 10:55:06,467 [INFO] db: Seeded 6 patients
+2026-12-20 10:55:06,467 [INFO] __main__: Database ready
+2026-12-20 10:55:06,467 [INFO] __main__: Loading knowledge base and embeddings …
+2026-12-20 10:55:06,481 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 10:55:06,482 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 10:55:06,661 [INFO] rag_implement: Embedder loaded from local cache in 0.2s
+2026-12-20 10:55:06,664 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-20 10:55:06,664 [INFO] __main__: RAG ready: 15 chunks, dim=384, model=all-MiniLM-L6-v2
+2026-12-20 10:55:06,664 [INFO] __main__: Loading Faster-Whisper (base) …
+2026-12-20 10:55:07,052 [INFO] __main__: STT ready
+2026-12-20 10:55:07,052 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 10:55:07,056 [INFO] __main__: Conversation engine ready
+2026-12-20 10:55:07,056 [INFO] __main__: Session cleanup thread started (interval=60s)
+2026-12-20 10:55:07,057 [INFO] __main__: Launching Gradio UI on 0.0.0.0:8000
+2026-12-20 10:55:07,122 [ERROR] elevenlabs_tts: ElevenLabs client init failed: 'pydantic.v1'
+2026-12-20 10:55:07,123 [WARNING] elevenlabs_tts: ElevenLabs TTS warmup failed: 'pydantic.v1'
+2026-12-20 10:55:07,246 [INFO] httpx: HTTP Request: GET http://localhost:8000/startup-events "HTTP/1.1 200 OK"
+2026-12-20 10:55:07,256 [INFO] httpx: HTTP Request: HEAD http://localhost:8000/ "HTTP/1.1 200 OK"
+2026-12-20 10:55:07,653 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 10:55:07,654 [INFO] httpx: HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-12-20 10:55:08,146 [INFO] httpx: HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-12-20 10:55:10,736 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 10:55:10,738 [INFO] intent_classifier: Qwen intent classifier ready in 3.7s
+2026-12-20 10:55:20,336 [INFO] session_manager: Session created call_id=CALL-8F82455C5DE9 phone=+916290923609 direction=inbound
+2026-12-20 10:55:20,339 [INFO] session_manager: [CALL-8F82455C5DE9] patient attached id=PAT006
+2026-12-20 10:55:20,418 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-20 10:55:23,957 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:55:42,902 [INFO] conversation_engine: [CALL-8F82455C5DE9] intent=greeting text='ami doctor dakhata chai'
+2026-12-20 10:55:43,811 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-20 10:55:43,906 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 10:55:44,880 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-20 10:55:44,882 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-20 10:55:44,891 [INFO] conversation_engine: [CALL-8F82455C5DE9] reply generated in 2.87s
+2026-12-20 10:55:46,608 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:55:54,004 [INFO] conversation_engine: [CALL-8F82455C5DE9] intent=unknown text='heard '
+2026-12-20 10:55:54,401 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 10:55:55,058 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-20 10:55:55,060 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-20 10:55:55,067 [INFO] conversation_engine: [CALL-8F82455C5DE9] reply generated in 1.61s
+2026-12-20 10:55:56,874 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:56:05,478 [INFO] conversation_engine: [CALL-8F82455C5DE9] intent=unknown text='agamikal '
+2026-12-20 10:56:05,676 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 10:56:06,504 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-20 10:56:06,506 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-20 10:56:06,514 [INFO] conversation_engine: [CALL-8F82455C5DE9] reply generated in 1.80s
+2026-12-20 10:56:09,606 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:56:25,848 [INFO] conversation_engine: [CALL-8F82455C5DE9] intent=unknown text='na ami bikala dakhabo '
+2026-12-20 10:56:26,292 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 10:56:27,262 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-20 10:56:27,275 [INFO] conversation_engine: [CALL-8F82455C5DE9] reply generated in 2.03s
+2026-12-20 10:56:28,969 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:56:35,971 [INFO] conversation_engine: [CALL-8F82455C5DE9] intent=unknown text='ha'
+2026-12-20 10:56:36,161 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 10:56:37,099 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-20 10:56:37,100 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-20 10:56:37,103 [INFO] conversation_engine: [CALL-8F82455C5DE9] action=book_appointment success=False
+2026-12-20 10:56:37,109 [INFO] conversation_engine: [CALL-8F82455C5DE9] reply generated in 1.93s
+2026-12-20 10:56:44,400 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:57:19,688 [INFO] conversation_engine: [CALL-8F82455C5DE9] intent=unknown text='tahola porsu din '
+2026-12-20 10:57:20,287 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 10:57:21,416 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-20 10:57:21,423 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-20 10:57:21,438 [INFO] conversation_engine: [CALL-8F82455C5DE9] reply generated in 2.91s
+2026-12-20 10:57:23,565 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:57:36,380 [INFO] conversation_engine: [CALL-8F82455C5DE9] intent=unknown text='na bikala '
+2026-12-20 10:57:37,156 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 10:57:37,859 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-20 10:57:37,863 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-20 10:57:37,872 [INFO] conversation_engine: [CALL-8F82455C5DE9] reply generated in 2.50s
+2026-12-20 10:57:39,922 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:57:50,524 [INFO] conversation_engine: [CALL-8F82455C5DE9] intent=greeting text='haa'
+2026-12-20 10:57:50,967 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 10:57:52,380 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-20 10:57:52,384 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-20 10:57:52,387 [INFO] conversation_engine: [CALL-8F82455C5DE9] action=book_appointment success=False
+2026-12-20 10:57:52,399 [INFO] conversation_engine: [CALL-8F82455C5DE9] reply generated in 3.06s
+2026-12-20 10:57:56,674 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 10:58:37,724 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-20 10:58:38,731 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-20 10:58:38,733 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-20 10:58:38,741 [INFO] session_manager: Session closed call_id=CALL-8F82455C5DE9 status=completed duration=198s turns=17
+2026-12-20 10:58:56,874 [INFO] session_manager: Session created call_id=CALL-A3DB6A78F332 phone=+916290923608 direction=inbound
+2026-12-20 10:59:00,213 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-20 11:04:07,076 [INFO] session_manager: Closing idle session CALL-A3DB6A78F332
+2026-12-20 11:04:07,093 [INFO] session_manager: Session closed call_id=CALL-A3DB6A78F332 status=completed duration=310s turns=1
+2026-12-20 11:04:07,094 [INFO] __main__: Cleanup: closed 1 idle sessions
+2026-12-20 23:54:05,080 [INFO] __main__: ============================================================
+2026-12-20 23:54:05,080 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-20 23:54:05,080 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-20 23:54:05,080 [INFO] __main__: ============================================================
+2026-12-20 23:54:05,168 [INFO] telephony: ThinkLab telephony server starting (provider=twilio) …
+2026-12-20 23:54:05,171 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-20 23:54:05,172 [INFO] db: Seeded 8 doctors
+2026-12-20 23:54:05,174 [INFO] db: Seeded 12 lab tests
+2026-12-20 23:54:05,206 [INFO] db: Seeded 6 patients
+2026-12-20 23:54:05,240 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-20 23:54:05,240 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-20 23:54:05,780 [INFO] rag_implement: Embedder loaded from local cache in 0.6s
+2026-12-20 23:54:05,786 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-20 23:54:05,787 [INFO] telephony: RAG ready: 15 chunks
+2026-12-20 23:54:06,716 [INFO] telephony: STT ready
+2026-12-20 23:54:06,717 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-20 23:54:06,718 [INFO] telephony: Conversation engine ready
+2026-12-20 23:54:06,723 [INFO] phone_call_service: Reminder engine started — polling every 60s for bookings starting in ~60 minutes
+2026-12-20 23:54:06,723 [INFO] telephony: Telephony server ready on port 8000
+2026-12-20 23:54:10,926 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-20 23:54:10,927 [INFO] intent_classifier: Qwen intent classifier ready in 4.2s
+2026-12-20 23:59:49,257 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-20 23:59:49,258 [INFO] phone_call_service: Twilio call placed SID=CA7ba1c96f6c4fca1b93dab7cf378bd6ca → +916290923609
+2026-12-21 00:00:19,576 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-21 00:00:19,577 [INFO] phone_call_service: Twilio call placed SID=CA9c71be8e86952ccd093599ce801f22db → +916290923609
+2026-12-21 00:01:23,680 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-21 00:01:23,681 [INFO] phone_call_service: Twilio call placed SID=CAae0b33e45c138aae3371db0019e8ac3a → +916290923609
+2026-12-21 00:01:30,110 [INFO] telephony: OUTBOUND-FLOW sid=CAae0b33e45c138aae3371db0019e8ac3a from=+17372508034 to=+916290923609 status=in-progress
+2026-12-21 00:01:30,122 [INFO] session_manager: Session created call_id=CALL-B5C0D732EE08 phone=+916290923609 direction=outbound
+2026-12-21 00:01:30,128 [INFO] session_manager: [CALL-B5C0D732EE08] patient attached id=PAT006
+2026-12-21 00:01:30,284 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-21 00:01:36,378 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:01:36,640 [INFO] telephony: [CALL-B5C0D732EE08] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_8a038fa0e6.mp3
+2026-12-21 00:02:34,338 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-21 00:02:34,339 [INFO] phone_call_service: Twilio call placed SID=CAb2c4363720c640ee79ef1a5fa7239563 → +916290923609
+2026-12-21 00:02:40,706 [INFO] telephony: OUTBOUND-FLOW sid=CAb2c4363720c640ee79ef1a5fa7239563 from=+17372508034 to=+916290923609 status=in-progress
+2026-12-21 00:02:40,714 [INFO] session_manager: Session created call_id=CALL-8F34C2CE1A7D phone=+916290923609 direction=outbound
+2026-12-21 00:02:40,718 [INFO] session_manager: [CALL-8F34C2CE1A7D] patient attached id=PAT006
+2026-12-21 00:02:44,529 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:02:44,702 [INFO] telephony: [CALL-8F34C2CE1A7D] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_2ca6996817.mp3
+2026-12-21 00:03:49,313 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-21 00:03:49,313 [INFO] phone_call_service: Twilio call placed SID=CAf1dfe53338652b777c130fb7fbf3c733 → +916290923609
+2026-12-21 00:03:54,312 [INFO] telephony: OUTBOUND-FLOW sid=CAf1dfe53338652b777c130fb7fbf3c733 from=+17372508034 to=+916290923609 status=in-progress
+2026-12-21 00:03:54,321 [INFO] session_manager: Session created call_id=CALL-C41F7DEF719A phone=+916290923609 direction=outbound
+2026-12-21 00:03:54,324 [INFO] session_manager: [CALL-C41F7DEF719A] patient attached id=PAT006
+2026-12-21 00:03:57,649 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:03:57,840 [INFO] telephony: [CALL-C41F7DEF719A] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_50c4451f10.mp3
+2026-12-21 00:07:06,793 [INFO] session_manager: Closing idle session CALL-B5C0D732EE08
+2026-12-21 00:07:06,804 [INFO] session_manager: Session closed call_id=CALL-B5C0D732EE08 status=completed duration=336s turns=1
+2026-12-21 00:07:06,804 [INFO] telephony: Cleanup: closed 1 idle sessions
+2026-12-21 00:07:53,311 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-21 00:07:53,312 [INFO] phone_call_service: Twilio call placed SID=CAbe37b86908b70c0da20e079d77ebcd8d → +916290923609
+2026-12-21 00:07:58,974 [INFO] telephony: OUTBOUND-FLOW sid=CAbe37b86908b70c0da20e079d77ebcd8d from=+17372508034 to=+916290923609 status=in-progress
+2026-12-21 00:07:58,982 [INFO] session_manager: Session created call_id=CALL-D9EF485845EA phone=+916290923609 direction=outbound
+2026-12-21 00:07:58,986 [INFO] session_manager: [CALL-D9EF485845EA] patient attached id=PAT006
+2026-12-21 00:08:02,469 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:08:02,634 [INFO] telephony: [CALL-D9EF485845EA] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_9a65c82ed7.mp3
+2026-12-21 00:08:06,809 [INFO] session_manager: Closing idle session CALL-8F34C2CE1A7D
+2026-12-21 00:08:06,817 [INFO] session_manager: Session closed call_id=CALL-8F34C2CE1A7D status=completed duration=326s turns=1
+2026-12-21 00:08:06,817 [INFO] telephony: Cleanup: closed 1 idle sessions
+2026-12-21 00:09:06,818 [INFO] session_manager: Closing idle session CALL-C41F7DEF719A
+2026-12-21 00:09:06,823 [INFO] session_manager: Session closed call_id=CALL-C41F7DEF719A status=completed duration=312s turns=1
+2026-12-21 00:09:06,823 [INFO] telephony: Cleanup: closed 1 idle sessions
+2026-12-21 00:13:06,843 [INFO] session_manager: Closing idle session CALL-D9EF485845EA
+2026-12-21 00:13:06,851 [INFO] session_manager: Session closed call_id=CALL-D9EF485845EA status=completed duration=307s turns=1
+2026-12-21 00:13:06,852 [INFO] telephony: Cleanup: closed 1 idle sessions
+2026-12-21 00:25:11,665 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-21 00:25:11,666 [INFO] phone_call_service: Twilio call placed SID=CAefb3aa3253eaef45a61af38280d9f5fc → +916290923609
+2026-12-21 00:25:20,681 [INFO] telephony: OUTBOUND-FLOW sid=CAefb3aa3253eaef45a61af38280d9f5fc from=+17372508034 to=+916290923609 status=in-progress
+2026-12-21 00:25:20,691 [INFO] session_manager: Session created call_id=CALL-1F20A18237EA phone=+916290923609 direction=outbound
+2026-12-21 00:25:20,696 [INFO] session_manager: [CALL-1F20A18237EA] patient attached id=PAT006
+2026-12-21 00:25:25,345 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:25:25,724 [INFO] telephony: [CALL-1F20A18237EA] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_091e9df57b.mp3
+2026-12-21 00:27:58,831 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-21 00:27:58,833 [INFO] phone_call_service: Twilio call placed SID=CA5028add74263e77ed2a770458699d098 → +916290923609
+2026-12-21 00:28:04,182 [INFO] telephony: OUTBOUND-FLOW sid=CA5028add74263e77ed2a770458699d098 from=+17372508034 to=+916290923609 status=in-progress
+2026-12-21 00:28:04,192 [INFO] session_manager: Session created call_id=CALL-938D3D3BD977 phone=+916290923609 direction=outbound
+2026-12-21 00:28:04,195 [INFO] session_manager: [CALL-938D3D3BD977] patient attached id=PAT006
+2026-12-21 00:28:09,036 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:28:09,225 [INFO] telephony: [CALL-938D3D3BD977] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_51f3f72eae.mp3
+2026-12-21 00:29:22,550 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-21 00:29:22,550 [INFO] phone_call_service: Twilio call placed SID=CA2e8a571cc39b54f774bda40673bc4e6d → +916290923609
+2026-12-21 00:29:28,536 [INFO] telephony: OUTBOUND-FLOW sid=CA2e8a571cc39b54f774bda40673bc4e6d from=+17372508034 to=+916290923609 status=in-progress
+2026-12-21 00:29:28,546 [INFO] session_manager: Session created call_id=CALL-4A0F31A47802 phone=+916290923609 direction=outbound
+2026-12-21 00:29:28,552 [INFO] session_manager: [CALL-4A0F31A47802] patient attached id=PAT006
+2026-12-21 00:29:32,676 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:29:32,863 [INFO] telephony: [CALL-4A0F31A47802] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_32ae82c914.mp3
+2026-12-21 00:31:06,942 [INFO] session_manager: Closing idle session CALL-1F20A18237EA
+2026-12-21 00:31:06,951 [INFO] session_manager: Session closed call_id=CALL-1F20A18237EA status=completed duration=346s turns=1
+2026-12-21 00:31:06,951 [INFO] telephony: Cleanup: closed 1 idle sessions
+2026-12-21 00:31:50,531 [INFO] telephony: Telephony server shut down.
+2026-12-21 00:31:54,829 [INFO] httpx: HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-12-21 00:32:00,662 [INFO] __main__: ============================================================
+2026-12-21 00:32:00,663 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-21 00:32:00,663 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-21 00:32:00,663 [INFO] __main__: ============================================================
+2026-12-21 00:32:00,755 [INFO] telephony: ThinkLab telephony server starting (provider=twilio) …
+2026-12-21 00:32:00,758 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-21 00:32:00,760 [INFO] db: Seeded 8 doctors
+2026-12-21 00:32:00,761 [INFO] db: Seeded 12 lab tests
+2026-12-21 00:32:00,790 [INFO] db: Seeded 6 patients
+2026-12-21 00:32:00,823 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-21 00:32:00,824 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-21 00:32:01,084 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-21 00:32:01,088 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-21 00:32:01,088 [INFO] telephony: RAG ready: 15 chunks
+2026-12-21 00:32:01,825 [INFO] telephony: STT ready
+2026-12-21 00:32:01,825 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-21 00:32:01,825 [INFO] telephony: Conversation engine ready
+2026-12-21 00:32:01,831 [INFO] phone_call_service: Reminder engine started — polling every 60s for bookings starting in ~60 minutes
+2026-12-21 00:32:01,831 [INFO] telephony: Telephony server ready on port 8000
+2026-12-21 00:32:14,766 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-21 00:32:14,767 [INFO] intent_classifier: Qwen intent classifier ready in 12.9s
+2026-12-21 00:32:19,968 [INFO] telephony: OUTBOUND-FLOW sid=CAtestlocal from=+17372508034 to=+916290923609 status=in-progress
+2026-12-21 00:32:19,994 [INFO] session_manager: Session created call_id=CALL-54E4065A9416 phone=+916290923609 direction=outbound
+2026-12-21 00:32:20,004 [INFO] session_manager: [CALL-54E4065A9416] patient attached id=PAT006
+2026-12-21 00:32:20,191 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_v3)
+2026-12-21 00:32:24,093 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:32:24,344 [INFO] telephony: [CALL-54E4065A9416] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_723d7cfb5d.mp3
+2026-12-21 00:33:13,372 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-21 00:33:13,375 [INFO] phone_call_service: Twilio call placed SID=CAf3263c900dd87122f8c3b9739fd721e8 → +916290923609
+2026-12-21 00:33:54,852 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-21 00:33:54,853 [INFO] phone_call_service: Twilio call placed SID=CA5558b0fb6f5aa826389333184aad4c45 → +916290923609
+2026-12-21 00:36:33,627 [INFO] __main__: ============================================================
+2026-12-21 00:36:33,628 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-21 00:36:33,628 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-21 00:36:33,628 [INFO] __main__: ============================================================
+2026-12-21 00:36:33,742 [INFO] telephony: ThinkLab telephony server starting (provider=twilio) …
+2026-12-21 00:36:33,745 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-21 00:36:33,747 [INFO] db: Seeded 8 doctors
+2026-12-21 00:36:33,748 [INFO] db: Seeded 12 lab tests
+2026-12-21 00:36:33,778 [INFO] db: Seeded 6 patients
+2026-12-21 00:36:33,808 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-21 00:36:33,808 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-21 00:36:34,414 [INFO] rag_implement: Embedder loaded from local cache in 0.6s
+2026-12-21 00:36:34,418 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-21 00:36:34,418 [INFO] telephony: RAG ready: 15 chunks
+2026-12-21 00:36:35,227 [INFO] telephony: STT ready
+2026-12-21 00:36:35,228 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-21 00:36:35,229 [INFO] telephony: Conversation engine ready
+2026-12-21 00:36:35,235 [INFO] phone_call_service: Reminder engine started — polling every 60s for bookings starting in ~60 minutes
+2026-12-21 00:36:35,235 [INFO] telephony: Telephony server ready on port 8000
+2026-12-21 00:36:35,236 [INFO] telephony: Telephony server shut down.
+2026-12-21 00:38:01,858 [INFO] session_manager: Closing idle session CALL-54E4065A9416
+2026-12-21 00:38:01,870 [INFO] session_manager: Session closed call_id=CALL-54E4065A9416 status=completed duration=341s turns=1
+2026-12-21 00:38:01,871 [INFO] telephony: Cleanup: closed 1 idle sessions
+2026-12-21 00:39:50,890 [INFO] httpx: HTTP Request: POST https://api.twilio.com/2010-04-01/Accounts/ACc4a5c68878ea9fa6636577ead4c90db9/Calls.json "HTTP/1.1 201 Created"
+2026-12-21 00:39:50,892 [INFO] phone_call_service: Twilio call placed SID=CA57ed81d642e84e5b81745b49fe62bebb → +916290923609
+2026-12-21 00:40:03,241 [INFO] telephony: OUTBOUND-FLOW sid=CA57ed81d642e84e5b81745b49fe62bebb from=+17372508034 to=+916290923609 status=in-progress
+2026-12-21 00:40:03,248 [INFO] session_manager: Session created call_id=CALL-40F6EA4D49ED phone=+916290923609 direction=outbound
+2026-12-21 00:40:03,258 [INFO] session_manager: [CALL-40F6EA4D49ED] patient attached id=PAT006
+2026-12-21 00:40:07,402 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:40:07,587 [INFO] telephony: [CALL-40F6EA4D49ED] session=outbound patient=+916290923609 audio=https://enunciatively-untombed-rachell.ngrok-free.dev/audio/reply_ce9585da63.mp3
+2026-12-21 00:40:22,591 [INFO] telephony: [CALL-40F6EA4D49ED] GATHER speech='Hello, hello. Hello, hello. Hello hello.' confidence=0.83344126 dur=0s url=
+2026-12-21 00:40:22,593 [INFO] conversation_engine: [CALL-40F6EA4D49ED] intent=greeting text='Hello, hello. Hello, hello. Hello hello.'
+2026-12-21 00:40:24,453 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-21 00:40:24,468 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-21 00:40:28,081 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 00:40:28,085 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-21 00:40:28,098 [INFO] conversation_engine: [CALL-40F6EA4D49ED] reply generated in 5.50s
+2026-12-21 00:40:31,919 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:45:38,973 [INFO] telephony: Telephony server shut down.
+2026-12-21 00:45:49,551 [INFO] __main__: ============================================================
+2026-12-21 00:45:49,552 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-21 00:45:49,552 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-21 00:45:49,552 [INFO] __main__: ============================================================
+2026-12-21 00:45:49,642 [INFO] telephony: ThinkLab telephony server starting (provider=twilio) …
+2026-12-21 00:45:49,647 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-21 00:45:49,648 [INFO] db: Seeded 8 doctors
+2026-12-21 00:45:49,649 [INFO] db: Seeded 12 lab tests
+2026-12-21 00:45:49,677 [INFO] db: Seeded 6 patients
+2026-12-21 00:45:49,709 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-21 00:45:49,709 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-21 00:45:49,964 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-21 00:45:49,969 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-21 00:45:49,969 [INFO] telephony: RAG ready: 15 chunks
+2026-12-21 00:45:50,746 [INFO] telephony: STT ready
+2026-12-21 00:45:50,746 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-21 00:45:50,747 [INFO] telephony: Conversation engine ready
+2026-12-21 00:45:50,752 [INFO] phone_call_service: Reminder engine started — polling every 60s for bookings starting in ~60 minutes
+2026-12-21 00:45:50,753 [INFO] telephony: Telephony server ready on port 8000
+2026-12-21 00:45:51,681 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-21 00:45:51,731 [INFO] conversation_engine: Groq client initialised (qwen/qwen3.8-27b)
+2026-12-21 00:45:51,882 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_flash_v2_5)
+2026-12-21 00:45:52,452 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 400 Bad Request"
+2026-12-21 00:45:52,452 [WARNING] elevenlabs_tts: ElevenLabs TTS warmup failed: ElevenLabs TTS synthesis failed: status_code: 400, body: {'detail': {'type': 'validation_error', 'code': 'invalid_parameters', 'message': "Model 'eleven_flash_v2_5' does not support language_code 'bn'.", 'status': 'unsupported_language', 'request_id': 'd512d88b6146cccf07c668521a0eedc1', 'param': 'language_code'}}
+2026-12-21 00:45:55,235 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-21 00:45:55,237 [INFO] intent_classifier: Qwen intent classifier ready in 4.5s
+2026-12-21 00:46:39,235 [INFO] telephony: Telephony server shut down.
+2026-12-21 00:46:49,300 [INFO] __main__: ============================================================
+2026-12-21 00:46:49,301 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-21 00:46:49,301 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-21 00:46:49,301 [INFO] __main__: ============================================================
+2026-12-21 00:46:49,383 [INFO] telephony: ThinkLab telephony server starting (provider=twilio) …
+2026-12-21 00:46:49,386 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-21 00:46:49,388 [INFO] db: Seeded 8 doctors
+2026-12-21 00:46:49,389 [INFO] db: Seeded 12 lab tests
+2026-12-21 00:46:49,417 [INFO] db: Seeded 6 patients
+2026-12-21 00:46:49,448 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-21 00:46:49,448 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-21 00:46:49,704 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-21 00:46:49,709 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-21 00:46:49,709 [INFO] telephony: RAG ready: 15 chunks
+2026-12-21 00:46:50,455 [INFO] telephony: STT ready
+2026-12-21 00:46:50,456 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-21 00:46:50,456 [INFO] telephony: Conversation engine ready
+2026-12-21 00:46:50,462 [INFO] phone_call_service: Reminder engine started — polling every 60s for bookings starting in ~60 minutes
+2026-12-21 00:46:50,462 [INFO] telephony: Telephony server ready on port 8000
+2026-12-21 00:46:51,377 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-21 00:46:51,423 [INFO] conversation_engine: Groq client initialised (qwen/qwen3.8-27b)
+2026-12-21 00:46:51,543 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_flash_v2_5)
+2026-12-21 00:46:52,105 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:46:52,106 [INFO] elevenlabs_tts: ElevenLabs TTS warmup successful
+2026-12-21 00:46:54,764 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-21 00:46:54,766 [INFO] intent_classifier: Qwen intent classifier ready in 4.3s
+2026-12-22 14:42:34,827 [ERROR] phone_call_service: Reminder scan error: disk I/O error
+2026-12-22 20:12:03,122 [ERROR] phone_call_service: Reminder scan error: disk I/O error
+2026-12-23 04:26:14,374 [ERROR] phone_call_service: Reminder scan error: disk I/O error

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "PAT001",
+    "name": "Subham Chatterjee",
+    "name_bn": "শুভম চট্টোপাধ্যায়",
+    "phone": "+919000000001",
+    "age": 35,
+    "gender": "male",
+    "address": "12 Ballygunge Place, Kolkata 700019",
+    "email": "subham.chatterjee@example.com",
+    "consent_given": true,
+    "opted_out": false
+  },
+  {
+    "id": "PAT002",
+    "name": "Rina Das",
+    "name_bn": "রিনা দাস",
+    "phone": "+919000000002",
+    "age": 52,
+    "gender": "female",
+    "address": "45 Lake Road, Kolkata 700029",
+    "email": "rina.das@example.com",
+    "consent_given": true,
+    "opted_out": false
+  },
+  {
+    "id": "PAT003",
+    "name": "Kartik Mondal",
+    "name_bn": "কার্তিক মণ্ডল",
+    "phone": "+919000000003",
+    "age": 68,
+    "gender": "male",
+    "address": "78 Behala Chowrasta, Kolkata 700034",
+    "email": "",
+    "consent_given": true,
+    "opted_out": false
+  },
+  {
+    "id": "PAT004",
+    "name": "Priyanka Saha",
+    "name_bn": "প্রিয়াঙ্কা সাহা",
+    "phone": "+919000000004",
+    "age": 28,
+    "gender": "female",
+    "address": "23 Salt Lake Sector V, Kolkata 700091",
+    "email": "priyanka.saha@example.com",
+    "consent_given": true,
+    "opted_out": false
+  },
+  {
+    "id": "PAT005",
+    "name": "Arun Kumar Roy",
+    "name_bn": "অরুণ কুমার রায়",
+    "phone": "+919000000005",
+    "age": 45,
+    "gender": "male",
+    "address": "5 Jadavpur, Kolkata 700032",
+    "email": "arun.roy@example.com",
+    "consent_given": true,
+    "opted_out": false
+  },
+  {
+    "id": "PAT006",
+    "name": "Debabrata Dutta",
+    "name_bn": "দেবব্রত দত্ত",
+    "phone": "+916290923609",
+    "age": 30,
+    "gender": "male",
+    "address": "Kolkata, West Bengal",
+    "email": "",
+    "consent_given": true,
+    "opted_out": false
+  }
+]

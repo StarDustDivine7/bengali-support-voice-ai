@@ -1,0 +1,29 @@
+services:
+  asterisk:
+    image: andrius/asterisk:latest
+    container_name: thinklab-asterisk
+    ports:
+      - "5060:5060/udp"
+      - "8088:8088/tcp"
+      - "10000-10099:10000-10099/udp"
+      # NOTE: no publish for 7001/udp. RTP flows container → host via
+      # host.docker.internal (Docker Desktop handles it); publishing the
+      # port would make Docker's UDP proxy bind host:7001 and race with
+      # the Python RTP server for Asterisk's packets.
+    volumes:
+      - ./config/http.conf:/etc/asterisk/http.conf:ro
+      - ./config/ari.conf:/etc/asterisk/ari.conf:ro
+      - ./config/rtp.conf:/etc/asterisk/rtp.conf:ro
+      - ./config/pjsip.conf:/etc/asterisk/pjsip.conf:ro
+      - ./config/extensions.conf:/etc/asterisk/extensions.conf:ro
+      - ../audio_outputs:/var/lib/asterisk/sounds/thinklab:ro
+      # ARI stored recordings live in /var/spool/asterisk/recording
+      # (ast_config_AST_RECORDING_DIR, singular, spool tree). This minimal
+      # image does not ship it, which made every channel record fail with
+      # "Unrecognized recording error: No such file or directory". Persist
+      # it so recording survives container recreation.
+      - asterisk-recordings:/var/spool/asterisk/recording
+    restart: unless-stopped
+
+volumes:
+  asterisk-recordings:

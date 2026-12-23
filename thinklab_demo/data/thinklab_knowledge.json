@@ -1,0 +1,77 @@
+[
+  {
+    "id": "KB001",
+    "category": "hours",
+    "text_en": "ThinkLab Diagnostic Laboratory is open Monday to Saturday from 7:00 AM to 8:00 PM and Sunday from 7:30 AM to 2:00 PM. The lab is located in Kolkata. For emergencies, our staff is available on call."
+  },
+  {
+    "id": "KB002",
+    "category": "home_collection",
+    "text_en": "Home sample collection is available across Kolkata between 7:00 AM and 12:00 PM. Home collection is completely free for orders above 500 rupees. For orders below 500 rupees, a nominal collection charge of 100 rupees applies. Patients must book home collection at least one day in advance."
+  },
+  {
+    "id": "KB003",
+    "category": "appointments",
+    "text_en": "Patients can reschedule or cancel appointments at least 2 hours before the scheduled slot without any charge. Cancellations within 2 hours of the appointment may incur a cancellation fee of 100 rupees. To reschedule, patients must call the lab or use the voice assistant."
+  },
+  {
+    "id": "KB004",
+    "category": "consultations",
+    "text_en": "OPD consultations are available by prior appointment for Cardiology, Dermatology, Neurology, Endocrinology, General Medicine, Gynaecology, and Pathology departments. Walk-in consultations are available on a first-come, first-served basis subject to doctor availability."
+  },
+  {
+    "id": "KB005",
+    "category": "emergency",
+    "text_en": "If a patient reports chest pain, severe breathlessness, sudden weakness, loss of consciousness, or any urgent medical distress, immediately advise them to visit the nearest emergency hospital. Our staff will escalate the call to a senior medical professional immediately."
+  },
+  {
+    "id": "KB006",
+    "category": "reports",
+    "text_en": "Test reports are available digitally via WhatsApp and email within the stipulated turnaround time. Patients can also collect printed reports from the lab. For urgent reports, patients may request priority processing at an additional charge of 200 rupees."
+  },
+  {
+    "id": "KB007",
+    "category": "payment",
+    "text_en": "ThinkLab accepts payment by cash, UPI, debit card, credit card, and net banking. Online payment can be made through the lab portal. Receipts are provided for all transactions. Insurance-linked billing is available for empanelled insurance providers."
+  },
+  {
+    "id": "KB008",
+    "category": "sample_preparation",
+    "text_en": "For fasting blood tests such as Fasting Blood Sugar and Lipid Profile, patients must fast for 8 to 12 hours before sample collection. Water is allowed during fasting. Patients should avoid strenuous exercise, alcohol, and smoking before sample collection."
+  },
+  {
+    "id": "KB009",
+    "category": "packages",
+    "text_en": "ThinkLab offers health checkup packages including a Complete Health Package at 2500 rupees covering CBC, blood sugar, HbA1c, liver, kidney, lipid profile, thyroid and urine tests. Senior citizens above 60 years get a 10 percent discount on all packages. Corporates can contact us for group health checkup rates."
+  },
+  {
+    "id": "KB010",
+    "category": "contact",
+    "text_en": "ThinkLab Diagnostic Laboratory can be reached by phone at our helpline number. Patients can also speak with our AI voice assistant for appointments, test information, report status, and home collection bookings. For complaints or feedback, patients may speak with our customer service team."
+  },
+  {
+    "id": "KB011",
+    "category": "covid",
+    "text_en": "ThinkLab offers RT-PCR and Rapid Antigen tests for COVID-19. RT-PCR results are available within 24 hours and home collection for COVID tests is available. All safety protocols are followed at the lab including sanitisation and social distancing."
+  },
+  {
+    "id": "KB012",
+    "category": "diabetic_care",
+    "text_en": "For diabetic patients, ThinkLab recommends quarterly HbA1c testing and annual lipid profile and kidney function tests. Our endocrinologist Dr. Taniya Dey is available Monday, Wednesday, and Friday afternoons for diabetes consultations. Fasting blood sugar and postprandial sugar tests are available daily."
+  },
+  {
+    "id": "KB013",
+    "category": "cardiac_care",
+    "text_en": "For cardiac patients, ThinkLab offers ECG, lipid profile, cardiac enzyme tests, and echocardiography referrals. Dr. Aritra Sen and Dr. Priya Roy from the Cardiology department are available for consultations. ECG results are available within 1 hour."
+  },
+  {
+    "id": "KB014",
+    "category": "women_health",
+    "text_en": "ThinkLab offers comprehensive women's health packages including hormonal panels, PAP smear, pregnancy tests, and thyroid function tests. Dr. Soma Chatterjee from the Gynaecology department is available Monday, Tuesday, Thursday, and Friday afternoons."
+  },
+  {
+    "id": "KB015",
+    "category": "senior_citizen",
+    "text_en": "Senior citizens above 60 years are eligible for a 10 percent discount on all tests and packages. Priority appointment slots are reserved for senior citizens between 8:00 AM and 9:00 AM. Home collection is available for senior citizens who are unable to visit the lab."
+  }
+]

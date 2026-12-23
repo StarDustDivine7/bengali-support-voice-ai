@@ -1,0 +1,1065 @@
+2026-12-22 12:06:07,531 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-22 12:06:07,532 [INFO] __main__: Initialising database …
+2026-12-22 12:06:07,535 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-22 12:06:07,535 [INFO] __main__: Loading knowledge base …
+2026-12-22 12:06:07,563 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-22 12:06:07,563 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-22 12:06:07,860 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-22 12:06:11,742 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-22 12:06:11,742 [INFO] __main__: Building conversation engine …
+2026-12-22 12:06:11,742 [INFO] __main__: Initialising TTS engine …
+2026-12-22 12:06:11,742 [INFO] __main__: Initialising LIS service …
+2026-12-22 12:06:11,743 [INFO] __main__: Loading Whisper STT model (base) — this may take 10–30 s …
+2026-12-22 12:06:12,069 [INFO] __main__: All components ready. Starting ARI loop …
+2026-12-22 12:06:13,515 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 12:06:13,545 [INFO] __main__: ARI WebSocket connected (app=thinklab-ai). Waiting for calls...
+2026-12-22 12:06:19,979 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/answer "HTTP/1.1 204 No Content"
+2026-12-22 12:06:21,332 [INFO] session_manager: Session created call_id=CALL-BDEE3B0B2BD8 phone=1002 direction=inbound
+2026-12-22 12:06:22,923 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_flash_v2_5)
+2026-12-22 12:06:24,299 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:06:24,626 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_16daa05a54 "HTTP/1.1 201 Created"
+2026-12-22 12:06:33,845 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:06:39,292 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:06:39,409 [INFO] faster_whisper: Processing audio with duration 00:03.620
+2026-12-22 12:06:41,752 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=greeting text='Hello, can you help me?'
+2026-12-22 12:06:45,396 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-22 12:06:45,403 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:06:59,151 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:06:59,153 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:06:59,162 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 17.41s
+2026-12-22 12:06:59,708 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:06:59,974 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_6741074ccc "HTTP/1.1 201 Created"
+2026-12-22 12:07:05,738 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:07:08,921 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:07:09,020 [INFO] faster_whisper: Processing audio with duration 00:01.380
+2026-12-22 12:07:10,069 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:07:10,331 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_ca918c4afe "HTTP/1.1 201 Created"
+2026-12-22 12:07:15,496 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:07:20,586 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:07:20,722 [INFO] faster_whisper: Processing audio with duration 00:03.280
+2026-12-22 12:07:28,249 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-22 12:07:30,006 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-22 12:07:30,007 [INFO] intent_classifier: Qwen intent classifier ready in 1.8s
+2026-12-22 12:07:30,854 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=unknown text='amit dr.Dhaya'
+2026-12-22 12:07:31,076 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:07:32,008 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:07:32,011 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:07:32,022 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 3.77s
+2026-12-22 12:07:32,512 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:07:32,771 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_4fdaa0ccf1 "HTTP/1.1 201 Created"
+2026-12-22 12:07:36,215 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:07:40,494 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:07:40,655 [INFO] faster_whisper: Processing audio with duration 00:02.460
+2026-12-22 12:07:41,544 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=unknown text='Ha Ha'
+2026-12-22 12:07:41,951 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:07:48,663 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:07:48,668 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:07:48,682 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 7.73s
+2026-12-22 12:07:49,216 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:07:49,517 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_b2a5817eed "HTTP/1.1 201 Created"
+2026-12-22 12:07:56,964 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:08:01,168 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:08:01,286 [INFO] faster_whisper: Processing audio with duration 00:02.380
+2026-12-22 12:08:02,413 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=greeting text='amannam deobruto'
+2026-12-22 12:08:02,549 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:08:03,807 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:08:03,812 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:08:03,824 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 2.22s
+2026-12-22 12:08:04,371 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:08:04,663 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_c7ecaafd94 "HTTP/1.1 201 Created"
+2026-12-22 12:08:10,665 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:08:18,485 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:08:18,656 [INFO] faster_whisper: Processing audio with duration 00:06.020
+2026-12-22 12:08:24,368 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=greeting text='koppun avela'
+2026-12-22 12:08:24,940 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:08:34,311 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:08:34,316 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:08:34,334 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 10.48s
+2026-12-22 12:08:34,930 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:08:35,269 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_4a3442fbe1 "HTTP/1.1 201 Created"
+2026-12-22 12:08:41,778 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:08:48,236 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:08:48,382 [INFO] faster_whisper: Processing audio with duration 00:04.640
+2026-12-22 12:08:52,479 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=cancel_appointment text='نامی پور سو دہ کو دہ کو آتا چاہیں'
+2026-12-22 12:08:52,655 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:09:00,139 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:09:00,143 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:09:00,152 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 8.44s
+2026-12-22 12:09:00,699 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:09:00,985 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_d45f135336 "HTTP/1.1 201 Created"
+2026-12-22 12:09:07,496 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:09:13,583 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:09:13,735 [INFO] faster_whisper: Processing audio with duration 00:04.280
+2026-12-22 12:09:18,424 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=cancel_appointment text='اما اگا میکل نہیں بوش سدین دیکھا گلتجے'
+2026-12-22 12:09:18,638 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:09:25,577 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:09:25,581 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:09:25,596 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 7.70s
+2026-12-22 12:09:26,189 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:09:26,535 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_0e48a16dc5 "HTTP/1.1 201 Created"
+2026-12-22 12:09:36,901 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:09:41,703 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:09:41,835 [INFO] faster_whisper: Processing audio with duration 00:02.980
+2026-12-22 12:09:43,012 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=greeting text='امی پورسو دین ده گا تچای'
+2026-12-22 12:09:43,215 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:09:48,190 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:09:48,195 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:09:48,205 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 5.98s
+2026-12-22 12:09:48,762 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:09:49,038 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_9f1e5051eb "HTTP/1.1 201 Created"
+2026-12-22 12:09:55,685 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:09:57,714 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:09:57,875 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:10:03,247 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:10:03,504 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_0253a0b985 "HTTP/1.1 201 Created"
+2026-12-22 12:10:08,338 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:10:13,121 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:10:13,249 [INFO] faster_whisper: Processing audio with duration 00:02.980
+2026-12-22 12:10:14,121 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=greeting text='tigat je bub koradau'
+2026-12-22 12:10:14,643 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:10:16,297 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:10:16,306 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:10:16,319 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 2.75s
+2026-12-22 12:10:16,910 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:10:17,252 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_57e5f3ef27 "HTTP/1.1 201 Created"
+2026-12-22 12:10:24,415 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:10:26,423 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:10:26,586 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:10:27,758 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=unknown text='Shreya, Shreya, Shreya, Shreya, Shreya.'
+2026-12-22 12:10:27,923 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:10:36,390 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:10:36,396 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:10:36,413 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 9.41s
+2026-12-22 12:10:36,931 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:10:37,186 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_ba39437ae7 "HTTP/1.1 201 Created"
+2026-12-22 12:10:42,443 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:10:44,463 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:10:44,590 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:10:49,714 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:10:49,966 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_6f4e33b3bb "HTTP/1.1 201 Created"
+2026-12-22 12:10:54,245 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:10:59,455 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:10:59,604 [INFO] faster_whisper: Processing audio with duration 00:03.380
+2026-12-22 12:11:00,203 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=unknown text='ki bhol le arekba bholo'
+2026-12-22 12:11:00,950 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:11:07,575 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:11:07,577 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:11:07,585 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 7.65s
+2026-12-22 12:11:08,096 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:11:08,346 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_158353b11a "HTTP/1.1 201 Created"
+2026-12-22 12:11:13,646 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/record?name=rec_1797921379_17&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:11:17,911 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797921379_17/file "HTTP/1.1 200 OK"
+2026-12-22 12:11:18,063 [INFO] faster_whisper: Processing audio with duration 00:02.440
+2026-12-22 12:11:19,187 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] intent=unknown text='... ...'
+2026-12-22 12:11:19,366 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:11:28,530 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:11:28,537 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:11:28,588 [INFO] conversation_engine: [CALL-BDEE3B0B2BD8] reply generated in 10.20s
+2026-12-22 12:11:29,144 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:11:29,450 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_62cec20f66 "HTTP/1.1 404 Not Found"
+2026-12-22 12:11:29,450 [WARNING] __main__: Playback attempt 1 failed on 1797921379.17 (Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_62cec20f66'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
+2026-12-22 12:11:30,456 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_62cec20f66 "HTTP/1.1 404 Not Found"
+2026-12-22 12:11:30,456 [WARNING] __main__: Playback attempt 2 failed on 1797921379.17 (Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797921379.17/play?media=sound%3Athinklab%2Freply_62cec20f66'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
+2026-12-22 12:11:31,463 [ERROR] __main__: Giving up playback on channel 1797921379.17 after retries
+2026-12-22 12:11:31,470 [INFO] session_manager: Session closed call_id=CALL-BDEE3B0B2BD8 status=completed duration=310s turns=25
+2026-12-22 12:53:29,557 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-22 12:53:29,558 [INFO] __main__: Initialising database …
+2026-12-22 12:53:29,561 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-22 12:53:29,561 [INFO] __main__: Loading knowledge base …
+2026-12-22 12:53:29,605 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-22 12:53:29,605 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-22 12:53:30,226 [INFO] rag_implement: Embedder loaded from local cache in 0.7s
+2026-12-22 12:53:30,241 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-22 12:53:30,242 [INFO] __main__: Building conversation engine …
+2026-12-22 12:53:30,242 [INFO] __main__: Initialising TTS engine …
+2026-12-22 12:53:30,242 [INFO] __main__: Initialising LIS service …
+2026-12-22 12:53:30,242 [INFO] __main__: Loading Whisper STT model (base) — this may take 10–30 s …
+2026-12-22 12:53:30,653 [INFO] __main__: All components ready. Starting ARI loop …
+2026-12-22 12:53:30,717 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 12:53:30,755 [INFO] __main__: ARI WebSocket connected (app=thinklab-ai). Waiting for calls...
+2026-12-22 12:53:38,599 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924218.0/answer "HTTP/1.1 204 No Content"
+2026-12-22 12:53:38,610 [INFO] session_manager: Session created call_id=CALL-7C6E862B4E8B phone=1002 direction=inbound
+2026-12-22 12:53:38,911 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_flash_v2_5)
+2026-12-22 12:53:39,684 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:53:39,973 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924218.0/play?media=sound%3Athinklab%2Freply_ca85efe5ed "HTTP/1.1 201 Created"
+2026-12-22 12:53:48,712 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924218.0/record?name=rec_1797924218_0&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:53:50,775 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924218_0/file "HTTP/1.1 200 OK"
+2026-12-22 12:53:51,036 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:53:55,492 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:53:55,695 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924218.0/play?media=sound%3Athinklab%2Freply_21094ab225 "HTTP/1.1 201 Created"
+2026-12-22 12:54:00,065 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924218.0/record?name=rec_1797924218_0&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:54:02,142 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924218_0/file "HTTP/1.1 200 OK"
+2026-12-22 12:54:02,308 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:54:03,430 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:54:03,604 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924218.0/play?media=sound%3Athinklab%2Freply_f06408a0db "HTTP/1.1 201 Created"
+2026-12-22 12:54:08,625 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924218.0/record?name=rec_1797924218_0&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:54:10,692 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924218_0/file "HTTP/1.1 200 OK"
+2026-12-22 12:54:10,866 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:54:11,498 [WARNING] __main__: Channel 1797924218.0: 3 silent turns — hanging up
+2026-12-22 12:54:11,504 [INFO] session_manager: Session closed call_id=CALL-7C6E862B4E8B status=completed duration=32s turns=1
+2026-12-22 12:54:11,506 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/channels/1797924218.0 "HTTP/1.1 204 No Content"
+2026-12-22 12:54:14,949 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/answer "HTTP/1.1 204 No Content"
+2026-12-22 12:54:14,959 [INFO] session_manager: Session created call_id=CALL-325DE617D8A8 phone=1002 direction=inbound
+2026-12-22 12:54:15,443 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:54:15,648 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/play?media=sound%3Athinklab%2Freply_219997e05d "HTTP/1.1 201 Created"
+2026-12-22 12:54:24,712 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/record?name=rec_1797924254_1&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:54:34,746 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924254_1/file "HTTP/1.1 200 OK"
+2026-12-22 12:54:34,903 [INFO] faster_whisper: Processing audio with duration 00:07.860
+2026-12-22 12:54:41,124 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-22 12:54:43,420 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-22 12:54:43,421 [INFO] intent_classifier: Qwen intent classifier ready in 2.3s
+2026-12-22 12:54:44,709 [INFO] conversation_engine: [CALL-325DE617D8A8] intent=greeting text='Þúng nè? Þúng nè? Þúng nè? Þúng nè?'
+2026-12-22 12:54:46,365 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-22 12:54:46,382 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:54:47,563 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:54:47,566 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:54:47,578 [INFO] conversation_engine: [CALL-325DE617D8A8] reply generated in 6.45s
+2026-12-22 12:54:47,995 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:54:48,221 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/play?media=sound%3Athinklab%2Freply_b81d48dc6d "HTTP/1.1 201 Created"
+2026-12-22 12:54:52,918 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/record?name=rec_1797924254_1&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:55:01,356 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924254_1/file "HTTP/1.1 200 OK"
+2026-12-22 12:55:01,558 [INFO] faster_whisper: Processing audio with duration 00:06.260
+2026-12-22 12:55:03,422 [INFO] conversation_engine: [CALL-325DE617D8A8] intent=cancel_appointment text='امانت امی داکتا دیکھتے چاہئے'
+2026-12-22 12:55:03,773 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:55:04,691 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-22 12:55:04,692 [WARNING] conversation_engine: Gemini failed (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), trying Groq …
+2026-12-22 12:55:04,752 [INFO] conversation_engine: Groq client initialised (qwen/qwen3.8-27b)
+2026-12-22 12:55:05,344 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 12:55:05,383 [INFO] conversation_engine: [CALL-325DE617D8A8] reply generated in 2.80s
+2026-12-22 12:55:05,819 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:55:06,059 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/play?media=sound%3Athinklab%2Freply_3e69ecfd0f "HTTP/1.1 201 Created"
+2026-12-22 12:55:12,334 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/record?name=rec_1797924254_1&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:55:14,409 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924254_1/file "HTTP/1.1 200 OK"
+2026-12-22 12:55:14,634 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:55:23,823 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:55:24,048 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/play?media=sound%3Athinklab%2Freply_bd952e9c86 "HTTP/1.1 201 Created"
+2026-12-22 12:55:29,401 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/record?name=rec_1797924254_1&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:55:36,605 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924254_1/file "HTTP/1.1 200 OK"
+2026-12-22 12:55:36,757 [INFO] faster_whisper: Processing audio with duration 00:04.520
+2026-12-22 12:55:38,842 [INFO] conversation_engine: [CALL-325DE617D8A8] intent=greeting text='امی داکتا دیکھتے جے'
+2026-12-22 12:55:39,246 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:55:45,633 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:55:45,639 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:55:45,649 [INFO] conversation_engine: [CALL-325DE617D8A8] reply generated in 8.09s
+2026-12-22 12:55:46,062 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:55:46,275 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/play?media=sound%3Athinklab%2Freply_76f0546daf "HTTP/1.1 201 Created"
+2026-12-22 12:55:51,672 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/record?name=rec_1797924254_1&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:55:56,027 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924254_1/file "HTTP/1.1 200 OK"
+2026-12-22 12:55:56,234 [INFO] faster_whisper: Processing audio with duration 00:02.520
+2026-12-22 12:55:57,782 [INFO] conversation_engine: [CALL-325DE617D8A8] intent=greeting text='ہمیں ہاڑے دیکھتا دیکھتے جے'
+2026-12-22 12:55:58,549 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:56:02,535 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:56:02,539 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:56:02,551 [INFO] conversation_engine: [CALL-325DE617D8A8] reply generated in 5.59s
+2026-12-22 12:56:02,935 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:56:03,130 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/play?media=sound%3Athinklab%2Freply_d275948b49 "HTTP/1.1 201 Created"
+2026-12-22 12:56:05,272 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/record?name=rec_1797924254_1&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:56:08,452 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924254_1/file "HTTP/1.1 200 OK"
+2026-12-22 12:56:08,708 [INFO] faster_whisper: Processing audio with duration 00:01.320
+2026-12-22 12:56:13,065 [INFO] conversation_engine: [CALL-325DE617D8A8] intent=unknown text='ha'
+2026-12-22 12:56:13,908 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:56:15,113 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:56:15,117 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:56:15,130 [INFO] conversation_engine: [CALL-325DE617D8A8] reply generated in 3.50s
+2026-12-22 12:56:15,565 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:56:15,836 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/play?media=sound%3Athinklab%2Freply_9b4d37402b "HTTP/1.1 201 Created"
+2026-12-22 12:56:21,925 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/record?name=rec_1797924254_1&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:56:23,946 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924254_1/file "HTTP/1.1 200 OK"
+2026-12-22 12:56:24,215 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:56:25,842 [INFO] conversation_engine: [CALL-325DE617D8A8] intent=negative text='I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry.'
+2026-12-22 12:56:26,199 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:56:27,219 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:56:27,223 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:56:27,236 [INFO] conversation_engine: [CALL-325DE617D8A8] reply generated in 2.26s
+2026-12-22 12:56:27,655 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:56:27,862 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/play?media=sound%3Athinklab%2Freply_a7f071f95a "HTTP/1.1 201 Created"
+2026-12-22 12:56:32,325 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/record?name=rec_1797924254_1&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:56:34,367 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924254_1/file "HTTP/1.1 200 OK"
+2026-12-22 12:56:34,553 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:56:36,481 [INFO] conversation_engine: [CALL-325DE617D8A8] intent=negative text='I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry.'
+2026-12-22 12:56:36,646 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:56:41,749 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:56:41,754 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:56:41,764 [INFO] conversation_engine: [CALL-325DE617D8A8] reply generated in 6.34s
+2026-12-22 12:56:42,161 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:56:42,390 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/play?media=sound%3Athinklab%2Freply_0a2baa7675 "HTTP/1.1 201 Created"
+2026-12-22 12:56:47,088 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/record?name=rec_1797924254_1&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:56:49,105 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924254_1/file "HTTP/1.1 200 OK"
+2026-12-22 12:56:49,377 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:56:51,132 [INFO] conversation_engine: [CALL-325DE617D8A8] intent=negative text='I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry.'
+2026-12-22 12:56:51,396 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:56:54,662 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:56:54,667 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:56:54,674 [INFO] session_manager: [CALL-325DE617D8A8] action_logged type=escalate success=True
+2026-12-22 12:56:54,674 [WARNING] session_manager: [CALL-325DE617D8A8] ESCALATED reason=emergency
+2026-12-22 12:56:54,674 [INFO] conversation_engine: [CALL-325DE617D8A8] action=escalate success=True
+2026-12-22 12:56:54,686 [INFO] conversation_engine: [CALL-325DE617D8A8] reply generated in 4.45s
+2026-12-22 12:56:55,218 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:56:55,479 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924254.1/play?media=sound%3Athinklab%2Freply_a7080cb5cc "HTTP/1.1 201 Created"
+2026-12-22 12:57:04,591 [INFO] session_manager: Session closed call_id=CALL-325DE617D8A8 status=escalated duration=169s turns=17
+2026-12-22 12:57:04,596 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/channels/1797924254.1 "HTTP/1.1 204 No Content"
+2026-12-22 12:57:15,281 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/answer "HTTP/1.1 204 No Content"
+2026-12-22 12:57:15,291 [INFO] session_manager: Session created call_id=CALL-EDAC99EC6DC2 phone=1002 direction=inbound
+2026-12-22 12:57:15,759 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:57:16,015 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/play?media=sound%3Athinklab%2Freply_6a97e6c8fd "HTTP/1.1 201 Created"
+2026-12-22 12:57:24,936 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/record?name=rec_1797924435_2&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:57:31,933 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924435_2/file "HTTP/1.1 200 OK"
+2026-12-22 12:57:32,096 [INFO] faster_whisper: Processing audio with duration 00:05.180
+2026-12-22 12:57:34,061 [INFO] conversation_engine: [CALL-EDAC99EC6DC2] intent=unknown text='امی آئیتو سے نہیں کچھا ہا دیر بیپری دیکھتے چے'
+2026-12-22 12:57:34,917 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:57:36,480 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:57:36,482 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:57:36,492 [INFO] conversation_engine: [CALL-EDAC99EC6DC2] reply generated in 3.52s
+2026-12-22 12:57:36,996 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:57:37,263 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/play?media=sound%3Athinklab%2Freply_7fef46584e "HTTP/1.1 201 Created"
+2026-12-22 12:57:44,842 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/record?name=rec_1797924435_2&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:57:50,279 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924435_2/file "HTTP/1.1 200 OK"
+2026-12-22 12:57:50,512 [INFO] faster_whisper: Processing audio with duration 00:03.600
+2026-12-22 12:58:00,882 [INFO] conversation_engine: [CALL-EDAC99EC6DC2] intent=negative text='بہتے بہتے دوستہ دفتی ہے'
+2026-12-22 12:58:01,552 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:58:03,476 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:58:03,480 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:58:03,490 [INFO] conversation_engine: [CALL-EDAC99EC6DC2] reply generated in 3.70s
+2026-12-22 12:58:04,008 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:58:04,279 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/play?media=sound%3Athinklab%2Freply_c919c36956 "HTTP/1.1 201 Created"
+2026-12-22 12:58:12,831 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/record?name=rec_1797924435_2&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:58:19,236 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924435_2/file "HTTP/1.1 200 OK"
+2026-12-22 12:58:19,554 [INFO] faster_whisper: Processing audio with duration 00:04.580
+2026-12-22 12:58:23,234 [INFO] conversation_engine: [CALL-EDAC99EC6DC2] intent=greeting text='ھا مین حاہ دیل دکتا دیکھتے جے'
+2026-12-22 12:58:23,909 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:58:25,289 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:58:25,292 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:58:25,303 [INFO] conversation_engine: [CALL-EDAC99EC6DC2] reply generated in 3.08s
+2026-12-22 12:58:25,702 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:58:25,933 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/play?media=sound%3Athinklab%2Freply_aedb8f6b78 "HTTP/1.1 201 Created"
+2026-12-22 12:58:29,794 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/record?name=rec_1797924435_2&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:58:31,911 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924435_2/file "HTTP/1.1 200 OK"
+2026-12-22 12:58:32,077 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:58:33,645 [INFO] conversation_engine: [CALL-EDAC99EC6DC2] intent=negative text='I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry.'
+2026-12-22 12:58:34,211 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 12:58:39,893 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 12:58:39,898 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 12:58:39,916 [INFO] conversation_engine: [CALL-EDAC99EC6DC2] reply generated in 7.25s
+2026-12-22 12:58:40,360 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:58:40,611 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/play?media=sound%3Athinklab%2Freply_52772eb30f "HTTP/1.1 201 Created"
+2026-12-22 12:58:46,677 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/record?name=rec_1797924435_2&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:58:48,772 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924435_2/file "HTTP/1.1 200 OK"
+2026-12-22 12:58:48,956 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 12:58:53,912 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:58:54,156 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/play?media=sound%3Athinklab%2Freply_7e693be9b1 "HTTP/1.1 201 Created"
+2026-12-22 12:58:59,549 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/record?name=rec_1797924435_2&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 12:58:59,648 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797924435_2/file "HTTP/1.1 200 OK"
+2026-12-22 12:58:59,842 [INFO] faster_whisper: Processing audio with duration 00:00.080
+2026-12-22 12:59:00,945 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 12:59:01,136 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/play?media=sound%3Athinklab%2Freply_d894eed6a8 "HTTP/1.1 404 Not Found"
+2026-12-22 12:59:01,138 [WARNING] __main__: Playback attempt 1 failed on 1797924435.2 (Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797924435.2/play?media=sound%3Athinklab%2Freply_d894eed6a8'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
+2026-12-22 12:59:02,144 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797924435.2/play?media=sound%3Athinklab%2Freply_d894eed6a8 "HTTP/1.1 404 Not Found"
+2026-12-22 12:59:02,145 [WARNING] __main__: Playback attempt 2 failed on 1797924435.2 (Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797924435.2/play?media=sound%3Athinklab%2Freply_d894eed6a8'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
+2026-12-22 12:59:03,150 [ERROR] __main__: Giving up playback on channel 1797924435.2 after retries
+2026-12-22 12:59:03,157 [INFO] session_manager: Session closed call_id=CALL-EDAC99EC6DC2 status=completed duration=107s turns=9
+2026-12-22 13:04:41,684 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-22 13:04:41,684 [INFO] __main__: Initialising database …
+2026-12-22 13:04:41,687 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-22 13:04:41,687 [INFO] __main__: Loading knowledge base …
+2026-12-22 13:04:41,719 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-22 13:04:41,719 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-22 13:04:42,082 [INFO] rag_implement: Embedder loaded from local cache in 0.4s
+2026-12-22 13:04:42,089 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-22 13:04:42,089 [INFO] __main__: Building conversation engine …
+2026-12-22 13:04:42,089 [INFO] __main__: Initialising TTS engine …
+2026-12-22 13:04:42,090 [INFO] __main__: Initialising LIS service …
+2026-12-22 13:04:42,090 [INFO] __main__: Loading Whisper STT model (medium) — this may take 10–30 s …
+2026-12-22 13:05:03,487 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-22 13:05:03,488 [INFO] __main__: Initialising database …
+2026-12-22 13:05:03,490 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-22 13:05:03,490 [INFO] __main__: Loading knowledge base …
+2026-12-22 13:05:03,521 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-22 13:05:03,521 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-22 13:05:03,708 [INFO] rag_implement: Embedder loaded from local cache in 0.2s
+2026-12-22 13:05:03,714 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-22 13:05:03,714 [INFO] __main__: Building conversation engine …
+2026-12-22 13:05:03,714 [INFO] __main__: Initialising TTS engine …
+2026-12-22 13:05:03,714 [INFO] __main__: Initialising LIS service …
+2026-12-22 13:05:03,714 [INFO] __main__: Loading Whisper STT model (medium) — this may take 10–30 s …
+2026-12-22 13:07:56,485 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-22 13:07:56,485 [INFO] __main__: Initialising database …
+2026-12-22 13:07:56,487 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-22 13:07:56,488 [INFO] __main__: Loading knowledge base …
+2026-12-22 13:07:56,516 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-22 13:07:56,516 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-22 13:07:56,919 [INFO] rag_implement: Embedder loaded from local cache in 0.4s
+2026-12-22 13:07:56,927 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-22 13:07:56,928 [INFO] __main__: Building conversation engine …
+2026-12-22 13:07:56,928 [INFO] __main__: Initialising TTS engine …
+2026-12-22 13:07:56,928 [INFO] __main__: Initialising LIS service …
+2026-12-22 13:07:56,928 [INFO] __main__: Loading Whisper STT model (medium) — this may take 10–30 s …
+2026-12-22 13:09:29,848 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-22 13:09:29,848 [INFO] __main__: Initialising database …
+2026-12-22 13:09:29,850 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-22 13:09:29,851 [INFO] __main__: Loading knowledge base …
+2026-12-22 13:09:29,880 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-22 13:09:29,880 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-22 13:09:30,120 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-22 13:09:30,127 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-22 13:09:30,128 [INFO] __main__: Building conversation engine …
+2026-12-22 13:09:30,128 [INFO] __main__: Initialising TTS engine …
+2026-12-22 13:09:30,128 [INFO] __main__: Initialising LIS service …
+2026-12-22 13:09:30,129 [INFO] __main__: Loading Whisper STT model (base) — this may take 10–30 s …
+2026-12-22 13:09:30,492 [INFO] __main__: All components ready. Starting ARI loop …
+2026-12-22 13:09:30,550 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 13:09:30,579 [INFO] __main__: ARI WebSocket connected (app=thinklab-ai). Waiting for calls...
+2026-12-22 13:09:36,065 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/answer "HTTP/1.1 204 No Content"
+2026-12-22 13:09:36,074 [INFO] session_manager: Session created call_id=CALL-85DDB842F784 phone=1002 direction=inbound
+2026-12-22 13:09:36,350 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_flash_v2_5)
+2026-12-22 13:09:36,971 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:09:37,267 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_89a09245d2 "HTTP/1.1 201 Created"
+2026-12-22 13:09:49,212 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/record?name=rec_1797925176_4&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:09:53,718 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925176_4/file "HTTP/1.1 200 OK"
+2026-12-22 13:09:53,948 [INFO] faster_whisper: Processing audio with duration 00:02.700
+2026-12-22 13:10:03,684 [INFO] faster_whisper: VAD filter removed 00:00.976 of audio
+2026-12-22 13:10:06,262 [INFO] conversation_engine: [CALL-85DDB842F784] intent=affirmative text='ammi doktodakatachai'
+2026-12-22 13:10:07,432 [INFO] conversation_engine: Gemini client initialised (gemini-2.0-flash-lite)
+2026-12-22 13:10:07,449 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 13:10:07,786 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-12-22 13:10:07,790 [WARNING] conversation_engine: Gemini failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), trying Groq …
+2026-12-22 13:10:07,842 [INFO] conversation_engine: Groq client initialised (qwen/qwen3.8-27b)
+2026-12-22 13:10:08,647 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:10:08,687 [INFO] conversation_engine: [CALL-85DDB842F784] reply generated in 2.42s
+2026-12-22 13:10:09,468 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:10:09,729 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_c4b0846e05 "HTTP/1.1 201 Created"
+2026-12-22 13:10:17,399 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/record?name=rec_1797925176_4&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:10:23,000 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925176_4/file "HTTP/1.1 200 OK"
+2026-12-22 13:10:23,290 [INFO] faster_whisper: Processing audio with duration 00:03.740
+2026-12-22 13:10:23,304 [INFO] faster_whisper: VAD filter removed 00:00.432 of audio
+2026-12-22 13:10:38,022 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-22 13:10:40,306 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-22 13:10:40,308 [INFO] intent_classifier: Qwen intent classifier ready in 2.3s
+2026-12-22 13:10:41,464 [INFO] conversation_engine: [CALL-85DDB842F784] intent=unknown text='may hade daktun daktun daktun'
+2026-12-22 13:10:42,316 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 13:10:42,590 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-12-22 13:10:42,591 [WARNING] conversation_engine: Gemini failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), trying Groq …
+2026-12-22 13:10:42,934 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:10:42,948 [INFO] conversation_engine: [CALL-85DDB842F784] reply generated in 4.93s
+2026-12-22 13:10:43,427 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:10:43,686 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_949e4e6f97 "HTTP/1.1 201 Created"
+2026-12-22 13:10:46,945 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/record?name=rec_1797925176_4&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:10:50,239 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925176_4/file "HTTP/1.1 200 OK"
+2026-12-22 13:10:50,613 [INFO] faster_whisper: Processing audio with duration 00:01.460
+2026-12-22 13:10:50,619 [INFO] faster_whisper: VAD filter removed 00:00.624 of audio
+2026-12-22 13:10:52,804 [INFO] conversation_engine: [CALL-85DDB842F784] intent=greeting text='H.'
+2026-12-22 13:10:53,053 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 13:10:53,333 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-12-22 13:10:53,335 [WARNING] conversation_engine: Gemini failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), trying Groq …
+2026-12-22 13:10:54,155 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:10:54,167 [INFO] conversation_engine: [CALL-85DDB842F784] reply generated in 2.13s
+2026-12-22 13:10:54,538 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:10:54,674 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_da6281f69a "HTTP/1.1 201 Created"
+2026-12-22 13:10:57,840 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/record?name=rec_1797925176_4&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:11:02,175 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925176_4/file "HTTP/1.1 200 OK"
+2026-12-22 13:11:02,450 [INFO] faster_whisper: Processing audio with duration 00:02.520
+2026-12-22 13:11:02,459 [INFO] faster_whisper: VAD filter removed 00:01.304 of audio
+2026-12-22 13:11:04,880 [INFO] conversation_engine: [CALL-85DDB842F784] intent=unknown text='ha'
+2026-12-22 13:11:05,138 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 13:11:05,431 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-12-22 13:11:05,435 [WARNING] conversation_engine: Gemini failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), trying Groq …
+2026-12-22 13:11:05,920 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:11:05,945 [INFO] conversation_engine: [CALL-85DDB842F784] reply generated in 2.07s
+2026-12-22 13:11:06,346 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:11:06,506 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_2d173fe1bb "HTTP/1.1 201 Created"
+2026-12-22 13:11:10,275 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/record?name=rec_1797925176_4&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:11:14,328 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925176_4/file "HTTP/1.1 200 OK"
+2026-12-22 13:11:14,690 [INFO] faster_whisper: Processing audio with duration 00:02.200
+2026-12-22 13:11:14,699 [INFO] faster_whisper: VAD filter removed 00:01.016 of audio
+2026-12-22 13:11:17,857 [INFO] conversation_engine: [CALL-85DDB842F784] intent=greeting text='Hey'
+2026-12-22 13:11:18,512 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 13:11:18,816 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-12-22 13:11:18,818 [WARNING] conversation_engine: Gemini failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), trying Groq …
+2026-12-22 13:11:19,337 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:11:19,352 [INFO] conversation_engine: [CALL-85DDB842F784] reply generated in 1.50s
+2026-12-22 13:11:19,735 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:11:19,906 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_a907e8e26e "HTTP/1.1 201 Created"
+2026-12-22 13:11:22,932 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/record?name=rec_1797925176_4&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:11:34,077 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925176_4/file "HTTP/1.1 200 OK"
+2026-12-22 13:11:34,301 [INFO] faster_whisper: Processing audio with duration 00:09.100
+2026-12-22 13:11:34,333 [INFO] faster_whisper: VAD filter removed 00:01.532 of audio
+2026-12-22 13:11:36,659 [INFO] conversation_engine: [CALL-85DDB842F784] intent=unknown text=', . . . . . . . . . . . . .'
+2026-12-22 13:11:37,095 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 13:11:37,403 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-12-22 13:11:37,404 [WARNING] conversation_engine: Gemini failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), trying Groq …
+2026-12-22 13:11:37,825 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:11:37,884 [INFO] conversation_engine: [CALL-85DDB842F784] reply generated in 2.50s
+2026-12-22 13:11:38,349 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:11:38,550 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_1dc6fa27c5 "HTTP/1.1 201 Created"
+2026-12-22 13:11:45,709 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/record?name=rec_1797925176_4&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:11:49,295 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925176_4/file "HTTP/1.1 200 OK"
+2026-12-22 13:11:49,696 [INFO] faster_whisper: Processing audio with duration 00:01.780
+2026-12-22 13:11:49,704 [INFO] faster_whisper: VAD filter removed 00:00.816 of audio
+2026-12-22 13:11:51,163 [INFO] conversation_engine: [CALL-85DDB842F784] intent=greeting text='Hey'
+2026-12-22 13:11:51,372 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 13:11:51,685 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-12-22 13:11:51,686 [WARNING] conversation_engine: Gemini failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), trying Groq …
+2026-12-22 13:11:52,078 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:11:52,088 [INFO] conversation_engine: [CALL-85DDB842F784] reply generated in 0.92s
+2026-12-22 13:11:52,466 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:11:52,763 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_2660f1f57a "HTTP/1.1 201 Created"
+2026-12-22 13:11:56,021 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/record?name=rec_1797925176_4&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:12:03,515 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925176_4/file "HTTP/1.1 200 OK"
+2026-12-22 13:12:03,749 [INFO] faster_whisper: Processing audio with duration 00:05.640
+2026-12-22 13:12:03,769 [INFO] faster_whisper: VAD filter removed 00:01.800 of audio
+2026-12-22 13:12:13,366 [INFO] conversation_engine: [CALL-85DDB842F784] intent=cancel_appointment text='ها امی ہوادی بگی ساتے دا کتھا وہ لچی چای'
+2026-12-22 13:12:13,956 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 13:12:14,275 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-12-22 13:12:14,276 [WARNING] conversation_engine: Gemini failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), trying Groq …
+2026-12-22 13:12:14,939 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:12:14,957 [INFO] conversation_engine: [CALL-85DDB842F784] reply generated in 2.98s
+2026-12-22 13:12:15,400 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:12:15,686 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_7ff5ddb299 "HTTP/1.1 201 Created"
+2026-12-22 13:12:21,639 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/record?name=rec_1797925176_4&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:12:27,275 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925176_4/file "HTTP/1.1 200 OK"
+2026-12-22 13:12:27,642 [INFO] faster_whisper: Processing audio with duration 00:03.800
+2026-12-22 13:12:27,658 [INFO] faster_whisper: VAD filter removed 00:01.936 of audio
+2026-12-22 13:12:28,604 [INFO] conversation_engine: [CALL-85DDB842F784] intent=greeting text='Hi Hi Hi Hi Hi Hi Hi Hi Hi'
+2026-12-22 13:12:29,168 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 13:12:29,466 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-12-22 13:12:29,468 [WARNING] conversation_engine: Gemini failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), trying Groq …
+2026-12-22 13:12:29,861 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:12:29,876 [INFO] conversation_engine: [CALL-85DDB842F784] reply generated in 1.27s
+2026-12-22 13:12:30,297 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:12:30,459 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_153959c221 "HTTP/1.1 201 Created"
+2026-12-22 13:12:33,995 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/record?name=rec_1797925176_4&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:12:35,734 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925176_4/file "HTTP/1.1 200 OK"
+2026-12-22 13:12:36,036 [INFO] faster_whisper: Processing audio with duration 00:01.700
+2026-12-22 13:12:36,043 [INFO] faster_whisper: VAD filter removed 00:01.700 of audio
+2026-12-22 13:12:36,507 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:12:36,675 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_9a2877a1b4 "HTTP/1.1 404 Not Found"
+2026-12-22 13:12:36,676 [WARNING] __main__: Playback attempt 1 failed on 1797925176.4 (Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_9a2877a1b4'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
+2026-12-22 13:12:37,685 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_9a2877a1b4 "HTTP/1.1 404 Not Found"
+2026-12-22 13:12:37,686 [WARNING] __main__: Playback attempt 2 failed on 1797925176.4 (Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797925176.4/play?media=sound%3Athinklab%2Freply_9a2877a1b4'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
+2026-12-22 13:12:38,688 [ERROR] __main__: Giving up playback on channel 1797925176.4 after retries
+2026-12-22 13:12:38,694 [INFO] session_manager: Session closed call_id=CALL-85DDB842F784 status=completed duration=182s turns=19
+2026-12-22 13:13:12,808 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925392.5/answer "HTTP/1.1 204 No Content"
+2026-12-22 13:13:12,834 [INFO] session_manager: Session created call_id=CALL-2A2E7EA1D80A phone=1002 direction=inbound
+2026-12-22 13:13:13,410 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:13:13,689 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925392.5/play?media=sound%3Athinklab%2Freply_c1055d6e79 "HTTP/1.1 201 Created"
+2026-12-22 13:13:25,446 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925392.5/record?name=rec_1797925392_5&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:13:29,430 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925392_5/file "HTTP/1.1 200 OK"
+2026-12-22 13:13:29,763 [INFO] faster_whisper: Processing audio with duration 00:02.180
+2026-12-22 13:13:29,771 [INFO] faster_whisper: VAD filter removed 00:00.080 of audio
+2026-12-22 13:13:31,927 [INFO] conversation_engine: [CALL-2A2E7EA1D80A] intent=negative text='امی حرد دکتا دیکھا دیکھا دیکھا دیکھا دیکھا'
+2026-12-22 13:13:32,409 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 13:13:32,709 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-12-22 13:13:32,711 [WARNING] conversation_engine: Gemini failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), trying Groq …
+2026-12-22 13:13:33,343 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:13:33,359 [INFO] conversation_engine: [CALL-2A2E7EA1D80A] reply generated in 2.67s
+2026-12-22 13:13:33,856 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:13:34,073 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925392.5/play?media=sound%3Athinklab%2Freply_49019e0829 "HTTP/1.1 201 Created"
+2026-12-22 13:13:43,557 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925392.5/record?name=rec_1797925392_5&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 13:13:49,629 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797925392_5/file "HTTP/1.1 200 OK"
+2026-12-22 13:13:49,986 [INFO] faster_whisper: Processing audio with duration 00:04.240
+2026-12-22 13:13:50,002 [INFO] faster_whisper: VAD filter removed 00:01.520 of audio
+2026-12-22 13:13:51,584 [INFO] conversation_engine: [CALL-2A2E7EA1D80A] intent=greeting text='امی حاضر دکتا دیکھتے چے'
+2026-12-22 13:13:51,754 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 13:13:52,046 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-12-22 13:13:52,047 [WARNING] conversation_engine: Gemini failed (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash-lite is no longer available. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}), trying Groq …
+2026-12-22 13:13:52,476 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:13:52,484 [INFO] conversation_engine: [CALL-2A2E7EA1D80A] reply generated in 1.70s
+2026-12-22 13:13:53,023 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 13:13:53,354 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925392.5/play?media=sound%3Athinklab%2Freply_46f249d710 "HTTP/1.1 201 Created"
+2026-12-22 13:14:01,766 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797925392.5/record?name=rec_1797925392_5&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 404 Not Found"
+2026-12-22 13:14:01,768 [WARNING] __main__: Record failed on channel 1797925392.5: 404 {"message":"Channel not found"}
+2026-12-22 13:14:01,774 [INFO] session_manager: Session closed call_id=CALL-2A2E7EA1D80A status=completed duration=48s turns=5
+2026-12-22 14:04:05,462 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-22 14:04:06,387 [INFO] __main__: Initialising database …
+2026-12-22 14:04:06,389 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-22 14:04:06,390 [INFO] __main__: Loading knowledge base …
+2026-12-22 14:04:06,430 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-22 14:04:06,431 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-22 14:04:06,933 [INFO] rag_implement: Embedder loaded from local cache in 0.5s
+2026-12-22 14:04:11,562 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-22 14:04:11,562 [INFO] __main__: Building conversation engine …
+2026-12-22 14:04:11,562 [INFO] __main__: Initialising TTS engine …
+2026-12-22 14:04:11,562 [INFO] __main__: Initialising LIS service …
+2026-12-22 14:04:11,562 [INFO] __main__: Loading Whisper STT model (medium) — this may take 10–30 s …
+2026-12-22 14:04:14,770 [INFO] __main__: All components ready. Starting ARI loop …
+2026-12-22 14:04:16,789 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 14:04:16,820 [INFO] __main__: ARI WebSocket connected (app=thinklab-ai). Waiting for calls...
+2026-12-22 14:04:57,435 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/answer "HTTP/1.1 204 No Content"
+2026-12-22 14:04:58,839 [INFO] session_manager: Session created call_id=CALL-0A0786AD784D phone=1002 direction=inbound
+2026-12-22 14:05:00,586 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_flash_v2_5)
+2026-12-22 14:05:01,382 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 14:05:01,710 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/play?media=sound%3Athinklab%2Freply_5a7b23eaad "HTTP/1.1 201 Created"
+2026-12-22 14:05:12,492 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/record?name=rec_1797928497_6&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 14:05:16,998 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797928497_6/file "HTTP/1.1 200 OK"
+2026-12-22 14:05:18,724 [INFO] faster_whisper: Processing audio with duration 00:02.560
+2026-12-22 14:05:27,964 [INFO] faster_whisper: VAD filter removed 00:00.528 of audio
+2026-12-22 14:05:40,570 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-22 14:05:43,102 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-22 14:05:43,103 [INFO] intent_classifier: Qwen intent classifier ready in 2.5s
+2026-12-22 14:05:44,343 [INFO] conversation_engine: [CALL-0A0786AD784D] intent=greeting text='అమా డిక్ట్ డికాత్ లాగు వాగు'
+2026-12-22 14:05:48,514 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-22 14:05:48,530 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 14:05:49,687 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 14:05:49,690 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 14:05:49,705 [INFO] conversation_engine: [CALL-0A0786AD784D] reply generated in 9.14s
+2026-12-22 14:05:50,227 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 14:05:50,488 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/play?media=sound%3Athinklab%2Freply_c63f2f0cdd "HTTP/1.1 201 Created"
+2026-12-22 14:05:59,829 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/record?name=rec_1797928497_6&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 14:06:04,838 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797928497_6/file "HTTP/1.1 200 OK"
+2026-12-22 14:06:05,147 [INFO] faster_whisper: Processing audio with duration 00:03.100
+2026-12-22 14:06:05,159 [INFO] faster_whisper: VAD filter removed 00:01.328 of audio
+2026-12-22 14:06:23,711 [INFO] conversation_engine: [CALL-0A0786AD784D] intent=greeting text='అమి డికాత దాకాత దికాత ఇచార ఇచార'
+2026-12-22 14:06:24,666 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 14:06:26,860 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 14:06:26,862 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 14:06:26,876 [INFO] conversation_engine: [CALL-0A0786AD784D] reply generated in 4.45s
+2026-12-22 14:06:27,481 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 14:06:27,797 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/play?media=sound%3Athinklab%2Freply_2f35c65893 "HTTP/1.1 201 Created"
+2026-12-22 14:06:40,113 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/record?name=rec_1797928497_6&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 14:06:45,856 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797928497_6/file "HTTP/1.1 200 OK"
+2026-12-22 14:06:46,394 [INFO] faster_whisper: Processing audio with duration 00:03.780
+2026-12-22 14:06:46,408 [INFO] faster_whisper: VAD filter removed 00:01.904 of audio
+2026-12-22 14:06:58,841 [INFO] conversation_engine: [CALL-0A0786AD784D] intent=greeting text='అమరిలి అకారి కాకి జని'
+2026-12-22 14:06:59,983 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 14:07:07,951 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 14:07:07,956 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 14:07:07,970 [INFO] conversation_engine: [CALL-0A0786AD784D] reply generated in 10.47s
+2026-12-22 14:07:08,414 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 14:07:08,682 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/play?media=sound%3Athinklab%2Freply_010e4a7272 "HTTP/1.1 201 Created"
+2026-12-22 14:07:16,862 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/record?name=rec_1797928497_6&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 14:07:19,697 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797928497_6/file "HTTP/1.1 200 OK"
+2026-12-22 14:07:19,944 [INFO] faster_whisper: Processing audio with duration 00:00.900
+2026-12-22 14:07:19,949 [INFO] faster_whisper: VAD filter removed 00:00.000 of audio
+2026-12-22 14:10:11,600 [INFO] conversation_engine: [CALL-0A0786AD784D] intent=unknown text='.'
+2026-12-22 14:10:12,220 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 14:10:14,539 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 14:10:14,543 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 14:10:15,682 [INFO] conversation_engine: [CALL-0A0786AD784D] reply generated in 5.47s
+2026-12-22 14:10:16,295 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 14:10:16,666 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/play?media=sound%3Athinklab%2Freply_7f318c92f7 "HTTP/1.1 201 Created"
+2026-12-22 14:10:31,255 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/record?name=rec_1797928497_6&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 14:10:33,355 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797928497_6/file "HTTP/1.1 200 OK"
+2026-12-22 14:10:33,678 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 14:10:33,681 [INFO] faster_whisper: VAD filter removed 00:00.200 of audio
+2026-12-22 14:10:34,083 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 14:10:34,240 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/play?media=sound%3Athinklab%2Freply_52ca113077 "HTTP/1.1 201 Created"
+2026-12-22 14:10:38,610 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/record?name=rec_1797928497_6&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 14:10:40,677 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797928497_6/file "HTTP/1.1 200 OK"
+2026-12-22 14:10:40,927 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 14:10:40,929 [INFO] faster_whisper: VAD filter removed 00:00.200 of audio
+2026-12-22 14:10:41,342 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 14:10:41,498 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/play?media=sound%3Athinklab%2Freply_928ddfdfdb "HTTP/1.1 201 Created"
+2026-12-22 14:10:45,935 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797928497.6/record?name=rec_1797928497_6&format=wav&maxDurationSeconds=20&maxSilenceSeconds=2&ifExists=overwrite&beep=false&terminateOn=any "HTTP/1.1 201 Created"
+2026-12-22 14:10:47,995 [INFO] httpx: HTTP Request: GET http://127.0.0.1:8088/ari/recordings/stored/rec_1797928497_6/file "HTTP/1.1 200 OK"
+2026-12-22 14:10:48,283 [INFO] faster_whisper: Processing audio with duration 00:00.200
+2026-12-22 14:10:48,284 [INFO] faster_whisper: VAD filter removed 00:00.200 of audio
+2026-12-22 14:10:48,286 [WARNING] __main__: Channel 1797928497.6: 3 silent turns — hanging up
+2026-12-22 14:10:48,290 [INFO] session_manager: Session closed call_id=CALL-0A0786AD784D status=completed duration=349s turns=9
+2026-12-22 14:10:48,293 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/channels/1797928497.6 "HTTP/1.1 204 No Content"
+2026-12-22 18:44:57,211 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-22 18:44:58,323 [INFO] __main__: Initialising database …
+2026-12-22 18:44:58,326 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-22 18:44:58,326 [INFO] __main__: Loading knowledge base …
+2026-12-22 18:44:58,366 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-22 18:44:58,367 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-22 18:44:59,091 [INFO] rag_implement: Embedder loaded from local cache in 0.8s
+2026-12-22 18:45:03,885 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-22 18:45:03,886 [INFO] __main__: Building conversation engine …
+2026-12-22 18:45:03,886 [INFO] __main__: Initialising TTS engine …
+2026-12-22 18:45:03,886 [INFO] __main__: Initialising LIS service …
+2026-12-22 18:45:03,886 [INFO] __main__: Loading Whisper STT model (medium) …
+2026-12-22 18:45:06,940 [INFO] __main__: All components ready.
+2026-12-22 18:45:06,941 [INFO] __main__: RTP UDP server bound to 0.0.0.0:7001
+2026-12-22 18:45:09,022 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 18:45:09,061 [INFO] __main__: ARI WebSocket connected (app=thinklab-ai). Waiting for calls...
+2026-12-22 18:45:19,404 [INFO] __main__: Inbound call ch=1797945319.0 from=1002
+2026-12-22 18:45:19,412 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797945319.0/answer "HTTP/1.1 204 No Content"
+2026-12-22 18:45:20,778 [INFO] session_manager: Session created call_id=CALL-552FAC94E83F phone=1002 direction=inbound
+2026-12-22 18:45:20,807 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/externalMedia?app=thinklab-ai&external_host=host.docker.internal%3A7001&format=ulaw&connection_type=client&direction=both&data=1797945319.0 "HTTP/1.1 200 OK"
+2026-12-22 18:45:20,808 [INFO] __main__: ExternalMedia ch=1797945319.0 ext_id=1797945320.1
+2026-12-22 18:45:20,810 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges?type=mixing "HTTP/1.1 200 OK"
+2026-12-22 18:45:20,813 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges/4f41c794-cd19-4d72-b0d5-8af3bcb20c4c/addChannel?channel=1797945319.0%2C1797945320.1 "HTTP/1.1 204 No Content"
+2026-12-22 18:45:22,562 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_multilingual_v2)
+2026-12-22 18:45:23,588 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 400 Bad Request"
+2026-12-22 18:45:23,589 [ERROR] asyncio: Task exception was never retrieved
+future: <Task finished name='Task-7' coro=<ExternalMediaChannel._stream_tts() done, defined at /Users/debabratadutta/Desktop/train_data/sip_trunk_service.py:285> exception=RuntimeError('ElevenLabs TTS synthesis failed: status_code: 400, body: {\'detail\': {\'type\': \'validation_error\', \'code\': \'invalid_parameters\', \'message\': "Model \'eleven_multilingual_v2\' does not support language_code \'bn\'.", \'status\': \'unsupported_language\', \'request_id\': \'4abd11dc4c67485899a01330fe7b5704\', \'param\': \'language_code\'}}')>
+Traceback (most recent call last):
+  File "/Users/debabratadutta/Desktop/train_data/elevenlabs_tts.py", line 122, in _synthesise_stream
+    for chunk in stream:
+  File "/Users/debabratadutta/Desktop/train_data/.venv/lib/python3.9/site-packages/elevenlabs/text_to_speech/client.py", line 170, in convert
+    raise ApiError(status_code=_response.status_code, body=_response_json)
+elevenlabs.core.api_error.ApiError: status_code: 400, body: {'detail': {'type': 'validation_error', 'code': 'invalid_parameters', 'message': "Model 'eleven_multilingual_v2' does not support language_code 'bn'.", 'status': 'unsupported_language', 'request_id': '4abd11dc4c67485899a01330fe7b5704', 'param': 'language_code'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/debabratadutta/Desktop/train_data/sip_trunk_service.py", line 295, in _stream_tts
+    mp3_buf.extend(chunk)
+  File "/Users/debabratadutta/Desktop/train_data/elevenlabs_tts.py", line 204, in speak_streamed
+    yield from _synthesise_stream(text, voice_id)
+  File "/Users/debabratadutta/Desktop/train_data/elevenlabs_tts.py", line 126, in _synthesise_stream
+    raise RuntimeError(f"ElevenLabs TTS synthesis failed: {exc}") from exc
+RuntimeError: ElevenLabs TTS synthesis failed: status_code: 400, body: {'detail': {'type': 'validation_error', 'code': 'invalid_parameters', 'message': "Model 'eleven_multilingual_v2' does not support language_code 'bn'.", 'status': 'unsupported_language', 'request_id': '4abd11dc4c67485899a01330fe7b5704', 'param': 'language_code'}}
+2026-12-22 18:45:27,326 [INFO] faster_whisper: Processing audio with duration 00:01.080
+2026-12-22 18:45:28,202 [INFO] faster_whisper: Processing audio with duration 00:01.080
+2026-12-22 18:45:29,724 [INFO] faster_whisper: Processing audio with duration 00:01.240
+2026-12-22 18:45:34,367 [INFO] faster_whisper: Processing audio with duration 00:01.620
+2026-12-22 18:45:37,872 [INFO] faster_whisper: Processing audio with duration 00:03.240
+2026-12-22 18:45:40,073 [INFO] faster_whisper: Processing audio with duration 00:01.100
+2026-12-22 18:45:42,264 [INFO] faster_whisper: Processing audio with duration 00:01.120
+2026-12-22 18:45:44,252 [INFO] faster_whisper: Processing audio with duration 00:01.200
+2026-12-22 18:45:47,116 [INFO] faster_whisper: Processing audio with duration 00:01.120
+2026-12-22 18:45:50,029 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/bridges/4f41c794-cd19-4d72-b0d5-8af3bcb20c4c "HTTP/1.1 204 No Content"
+2026-12-22 18:45:50,037 [INFO] session_manager: Session closed call_id=CALL-552FAC94E83F status=completed duration=29s turns=1
+2026-12-22 18:45:50,037 [INFO] __main__: Call ended ch=1797945319.0
+2026-12-22 18:45:50,274 [INFO] faster_whisper: Processing audio with duration 00:00.960
+2026-12-22 18:49:36,286 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-22 18:49:36,286 [INFO] __main__: Initialising database …
+2026-12-22 18:49:36,289 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-22 18:49:36,289 [INFO] __main__: Loading knowledge base …
+2026-12-22 18:49:36,322 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-22 18:49:36,322 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-22 18:49:36,562 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-22 18:49:36,566 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-22 18:49:36,566 [INFO] __main__: Building conversation engine …
+2026-12-22 18:49:36,566 [INFO] __main__: Initialising TTS engine …
+2026-12-22 18:49:36,566 [INFO] __main__: Initialising LIS service …
+2026-12-22 18:49:36,566 [INFO] __main__: Loading Whisper STT model (medium) …
+2026-12-22 18:49:39,267 [INFO] __main__: All components ready.
+2026-12-22 18:49:39,268 [INFO] __main__: RTP UDP server bound to 0.0.0.0:7001
+2026-12-22 18:49:39,353 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 18:49:39,384 [INFO] __main__: ARI WebSocket connected (app=thinklab-ai). Waiting for calls...
+2026-12-22 18:49:51,081 [INFO] __main__: Inbound call ch=1797945591.2 from=1002
+2026-12-22 18:49:51,088 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797945591.2/answer "HTTP/1.1 204 No Content"
+2026-12-22 18:49:51,098 [INFO] session_manager: Session created call_id=CALL-5B0070AE8631 phone=1002 direction=inbound
+2026-12-22 18:49:51,110 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/externalMedia?app=thinklab-ai&external_host=host.docker.internal%3A7001&format=ulaw&connection_type=client&direction=both&data=1797945591.2 "HTTP/1.1 200 OK"
+2026-12-22 18:49:51,111 [INFO] __main__: ExternalMedia ch=1797945591.2 ext_id=1797945591.3
+2026-12-22 18:49:51,112 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges?type=mixing "HTTP/1.1 200 OK"
+2026-12-22 18:49:51,115 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges/2fe58c9c-f603-4a1b-ae06-516ad6126b44/addChannel?channel=1797945591.2%2C1797945591.3 "HTTP/1.1 204 No Content"
+2026-12-22 18:49:51,389 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_flash_v2_5)
+2026-12-22 18:49:52,407 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 18:49:52,759 [ERROR] asyncio: Task exception was never retrieved
+future: <Task finished name='Task-7' coro=<ExternalMediaChannel._stream_tts() done, defined at /Users/debabratadutta/Desktop/train_data/sip_trunk_service.py:284> exception=gaierror(8, 'nodename nor servname provided, or not known')>
+Traceback (most recent call last):
+  File "/Users/debabratadutta/Desktop/train_data/sip_trunk_service.py", line 329, in _stream_tts
+    self.rtp_sender.send_ulaw(frame)
+  File "/Users/debabratadutta/Desktop/train_data/sip_trunk_service.py", line 98, in send_ulaw
+    self._sock.sendto(header + payload, self._addr)
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+2026-12-22 18:49:54,486 [INFO] faster_whisper: Processing audio with duration 00:01.360
+2026-12-22 18:49:58,957 [INFO] faster_whisper: Processing audio with duration 00:03.280
+2026-12-22 18:50:19,248 [INFO] faster_whisper: Processing audio with duration 00:18.380
+2026-12-22 18:50:40,024 [INFO] faster_whisper: Processing audio with duration 00:20.740
+2026-12-22 18:50:48,845 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/bridges/2fe58c9c-f603-4a1b-ae06-516ad6126b44 "HTTP/1.1 204 No Content"
+2026-12-22 18:50:48,854 [INFO] session_manager: Session closed call_id=CALL-5B0070AE8631 status=completed duration=57s turns=1
+2026-12-22 18:50:48,855 [INFO] __main__: Call ended ch=1797945591.2
+2026-12-22 18:50:49,051 [INFO] faster_whisper: Processing audio with duration 00:07.380
+2026-12-22 18:54:29,249 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-22 18:54:29,250 [INFO] __main__: Initialising database …
+2026-12-22 18:54:29,252 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-22 18:54:29,252 [INFO] __main__: Loading knowledge base …
+2026-12-22 18:54:29,284 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-22 18:54:29,284 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-22 18:54:29,547 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-22 18:54:29,551 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-22 18:54:29,551 [INFO] __main__: Building conversation engine …
+2026-12-22 18:54:29,551 [INFO] __main__: Initialising TTS engine …
+2026-12-22 18:54:29,552 [INFO] __main__: Initialising LIS service …
+2026-12-22 18:54:29,552 [INFO] __main__: Loading Whisper STT model (medium) …
+2026-12-22 18:54:32,162 [INFO] __main__: All components ready.
+2026-12-22 18:54:32,163 [INFO] __main__: RTP UDP server bound to 0.0.0.0:7001
+2026-12-22 18:54:32,227 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 18:54:32,256 [INFO] __main__: ARI WebSocket connected (app=thinklab-ai). Waiting for calls...
+2026-12-22 18:54:37,001 [INFO] __main__: Inbound call ch=1797945876.4 from=1002
+2026-12-22 18:54:37,007 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797945876.4/answer "HTTP/1.1 204 No Content"
+2026-12-22 18:54:37,026 [INFO] session_manager: Session created call_id=CALL-A0A8F05AFDA3 phone=1002 direction=inbound
+2026-12-22 18:54:37,035 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/externalMedia?app=thinklab-ai&external_host=host.docker.internal%3A7001&format=ulaw&connection_type=client&direction=both&data=1797945876.4 "HTTP/1.1 200 OK"
+2026-12-22 18:54:37,036 [INFO] __main__: ExternalMedia ch=1797945876.4 ext_id=1797945877.5
+2026-12-22 18:54:37,038 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges?type=mixing "HTTP/1.1 200 OK"
+2026-12-22 18:54:37,040 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges/2c16e05c-83a5-499a-9390-9f97ea81b4a3/addChannel?channel=1797945876.4%2C1797945877.5 "HTTP/1.1 204 No Content"
+2026-12-22 18:54:37,312 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_flash_v2_5)
+2026-12-22 18:54:37,797 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 18:54:45,183 [INFO] faster_whisper: Processing audio with duration 00:05.200
+2026-12-22 18:54:49,285 [INFO] faster_whisper: Processing audio with duration 00:02.620
+2026-12-22 18:54:51,581 [INFO] faster_whisper: Processing audio with duration 00:02.020
+2026-12-22 18:54:58,209 [INFO] faster_whisper: Processing audio with duration 00:06.020
+2026-12-22 18:55:02,590 [INFO] faster_whisper: Processing audio with duration 00:02.120
+2026-12-22 18:55:05,422 [INFO] faster_whisper: Processing audio with duration 00:02.460
+2026-12-22 18:55:08,985 [INFO] faster_whisper: Processing audio with duration 00:01.580
+2026-12-22 18:55:19,419 [INFO] faster_whisper: Processing audio with duration 00:09.680
+2026-12-22 18:55:32,431 [INFO] faster_whisper: Processing audio with duration 00:12.660
+2026-12-22 18:55:35,782 [INFO] faster_whisper: Processing audio with duration 00:02.360
+2026-12-22 18:55:37,893 [INFO] faster_whisper: Processing audio with duration 00:01.080
+2026-12-22 18:55:48,613 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/bridges/2c16e05c-83a5-499a-9390-9f97ea81b4a3 "HTTP/1.1 204 No Content"
+2026-12-22 18:55:48,623 [INFO] session_manager: Session closed call_id=CALL-A0A8F05AFDA3 status=completed duration=71s turns=1
+2026-12-22 18:55:48,625 [INFO] __main__: Call ended ch=1797945876.4
+2026-12-22 18:55:48,853 [INFO] faster_whisper: Processing audio with duration 00:10.460
+2026-12-22 19:15:08,976 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 19:16:45,429 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 19:18:04,389 [INFO] __main__: [1797945876.4] user said: మామిసికలింగా పాలికలి మాకలిలిలి ఉది మాలకలి ఆదికలి మాలకలిలో లాలక్లలి.
+2026-12-22 19:18:04,391 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-22 19:18:19,949 [INFO] __main__: [1797945876.4] user said: .
+2026-12-22 19:18:19,951 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-22 19:18:27,575 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-22 19:18:27,582 [INFO] intent_classifier: Qwen intent classifier ready in 7.6s
+2026-12-22 19:18:35,185 [WARNING] intent_classifier: Could not load Qwen model (Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.) — falling back to keyword rules
+2026-12-22 19:18:35,341 [INFO] conversation_engine: [CALL-A0A8F05AFDA3] intent=unknown text='మామిసికలింగా పాలికలి మాకలిలిలి ఉది మాలకలి ఆదికలి మాలకలిలో లాలక్లలి.'
+2026-12-22 19:18:41,104 [INFO] conversation_engine: [CALL-A0A8F05AFDA3] intent=unknown text='.'
+2026-12-22 19:18:53,212 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-22 19:18:53,215 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-22 19:18:53,273 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 19:18:53,276 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-22 19:18:54,399 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 19:18:54,402 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 19:18:56,969 [INFO] conversation_engine: [CALL-A0A8F05AFDA3] reply generated in 52.58s
+2026-12-22 19:18:56,970 [INFO] __main__: [1797945876.4] reply: ক্ষমা করবেন, আপনার কথাটি আমি ঠিক বুঝতে পারছি না। আপনি কি বাংলা বা ইংরেজিতে একটু 
+2026-12-22 19:18:57,486 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 19:19:00,709 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 19:19:00,713 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-22 19:19:00,725 [INFO] conversation_engine: [CALL-A0A8F05AFDA3] reply generated in 40.77s
+2026-12-22 19:19:00,726 [INFO] __main__: [1797945876.4] reply: নমস্কার, আমি শুনতে পাচ্ছি না আপনি কী বলছেন। আপনার যদি কোনো পরীক্ষা বা ডাক্তারের 
+2026-12-22 19:19:01,072 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 19:19:06,426 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/channels/1797945876.4 "HTTP/1.1 404 Not Found"
+2026-12-22 19:19:06,426 [WARNING] __main__: Hangup failed 1797945876.4: Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797945876.4'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-22 19:19:11,593 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/channels/1797945876.4 "HTTP/1.1 404 Not Found"
+2026-12-22 19:19:11,594 [WARNING] __main__: Hangup failed 1797945876.4: Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797945876.4'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-22 19:19:27,999 [INFO] __main__: Inbound call ch=1797947367.6 from=1002
+2026-12-22 19:19:28,005 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797947367.6/answer "HTTP/1.1 204 No Content"
+2026-12-22 19:19:28,017 [INFO] session_manager: Session created call_id=CALL-C868C073D956 phone=1002 direction=inbound
+2026-12-22 19:19:28,057 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/externalMedia?app=thinklab-ai&external_host=host.docker.internal%3A7001&format=ulaw&connection_type=client&direction=both&data=1797947367.6 "HTTP/1.1 200 OK"
+2026-12-22 19:19:28,058 [INFO] __main__: ExternalMedia ch=1797947367.6 ext_id=1797947368.7
+2026-12-22 19:19:28,063 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges?type=mixing "HTTP/1.1 200 OK"
+2026-12-22 19:19:28,069 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges/f25fca12-e294-4345-88b4-4fe885b0dc5b/addChannel?channel=1797947367.6%2C1797947368.7 "HTTP/1.1 204 No Content"
+2026-12-22 19:19:28,569 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 19:19:31,325 [INFO] faster_whisper: Processing audio with duration 00:01.180
+2026-12-22 19:19:33,537 [INFO] faster_whisper: Processing audio with duration 00:01.100
+2026-12-22 19:19:38,091 [INFO] faster_whisper: Processing audio with duration 00:02.720
+2026-12-22 19:19:41,549 [INFO] faster_whisper: Processing audio with duration 00:03.180
+2026-12-22 19:19:43,358 [INFO] faster_whisper: Processing audio with duration 00:01.780
+2026-12-22 19:19:54,633 [INFO] faster_whisper: Processing audio with duration 00:04.180
+2026-12-22 19:20:17,170 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 19:20:17,736 [INFO] faster_whisper: Processing audio with duration 00:01.080
+2026-12-22 19:20:29,382 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-22 19:20:29,849 [INFO] faster_whisper: Processing audio with duration 00:01.780
+2026-12-22 22:50:54,462 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-22 22:50:55,584 [INFO] __main__: Initialising database …
+2026-12-22 22:50:55,587 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-22 22:50:55,587 [INFO] __main__: Loading knowledge base …
+2026-12-22 22:50:55,624 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-22 22:50:55,624 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-22 22:51:06,178 [INFO] rag_implement: Embedder loaded from local cache in 10.6s
+2026-12-22 22:51:10,640 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-22 22:51:10,640 [INFO] __main__: Building conversation engine …
+2026-12-22 22:51:10,640 [INFO] __main__: Initialising TTS engine …
+2026-12-22 22:51:10,640 [INFO] __main__: Initialising LIS service …
+2026-12-22 22:51:10,640 [INFO] __main__: Loading Whisper STT model (medium) …
+2026-12-22 22:51:13,910 [INFO] __main__: All components ready.
+2026-12-22 22:51:13,911 [INFO] __main__: RTP UDP server bound to 0.0.0.0:7001
+2026-12-22 22:51:15,651 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 22:51:15,686 [INFO] __main__: ARI WebSocket connected (app=thinklab-ai). Waiting for calls...
+2026-12-22 23:17:23,333 [INFO] __main__: Inbound call ch=1797961643.0 from=1002
+2026-12-22 23:17:23,347 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797961643.0/answer "HTTP/1.1 204 No Content"
+2026-12-22 23:17:24,801 [INFO] session_manager: Session created call_id=CALL-2481EB19B3BB phone=1002 direction=inbound
+2026-12-22 23:17:24,814 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/externalMedia?app=thinklab-ai&external_host=host.docker.internal%3A7001&format=ulaw&connection_type=client&direction=both&data=1797961643.0 "HTTP/1.1 500 Internal Server Error"
+2026-12-22 23:17:24,815 [ERROR] __main__: Unhandled ARI event error (StasisStart): Server error '500 Internal Server Error' for url 'http://127.0.0.1:8088/ari/channels/externalMedia?app=thinklab-ai&external_host=host.docker.internal%3A7001&format=ulaw&connection_type=client&direction=both&data=1797961643.0'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+Traceback (most recent call last):
+  File "/Users/debabratadutta/Desktop/train_data/sip_trunk_service.py", line 668, in _run_ari_session
+    ext = await asyncio.to_thread(
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/thread.py", line 52, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/Users/debabratadutta/Desktop/train_data/sip_trunk_service.py", line 446, in start_external_media
+    resp.raise_for_status()
+  File "/Users/debabratadutta/Desktop/train_data/.venv/lib/python3.9/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8088/ari/channels/externalMedia?app=thinklab-ai&external_host=host.docker.internal%3A7001&format=ulaw&connection_type=client&direction=both&data=1797961643.0'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+2026-12-22 23:19:46,632 [INFO] __main__: Call ended ch=1797961643.0
+2026-12-22 23:20:51,343 [ERROR] __main__: ARI loop crashed (no close frame received or sent) — reconnecting in 3s
+2026-12-22 23:20:54,346 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 23:20:54,347 [ERROR] __main__: ARI loop crashed (did not receive a valid HTTP response) — reconnecting in 3s
+2026-12-22 23:20:57,348 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 23:20:57,351 [ERROR] __main__: ARI loop crashed (did not receive a valid HTTP response) — reconnecting in 3s
+2026-12-22 23:21:00,352 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 23:21:00,353 [ERROR] __main__: ARI loop crashed ([Errno 61] Connect call failed ('127.0.0.1', 8088)) — reconnecting in 3s
+2026-12-22 23:21:03,354 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-22 23:21:03,358 [INFO] __main__: ARI WebSocket connected (app=thinklab-ai). Waiting for calls...
+2026-12-22 23:21:33,770 [INFO] __main__: Call ended ch=1797961879.0
+2026-12-23 00:26:43,594 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-23 00:26:43,595 [INFO] __main__: Initialising database …
+2026-12-23 00:26:43,597 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-23 00:26:43,597 [INFO] __main__: Loading knowledge base …
+2026-12-23 00:26:43,634 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-23 00:26:43,634 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-23 00:26:44,256 [INFO] rag_implement: Embedder loaded from local cache in 0.7s
+2026-12-23 00:26:47,291 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-23 00:26:47,291 [INFO] __main__: Building conversation engine …
+2026-12-23 00:26:47,292 [INFO] __main__: Initialising TTS engine …
+2026-12-23 00:26:47,292 [INFO] __main__: Initialising LIS service …
+2026-12-23 00:26:47,292 [INFO] __main__: Loading Whisper STT model (medium) …
+2026-12-23 00:26:50,610 [INFO] __main__: All components ready.
+2026-12-23 00:26:50,611 [INFO] __main__: RTP UDP server bound to 0.0.0.0:7001
+2026-12-23 00:26:52,963 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-23 00:26:52,999 [INFO] __main__: ARI WebSocket connected (app=thinklab-ai). Waiting for calls...
+2026-12-23 00:26:59,423 [INFO] __main__: Inbound call ch=1797965819.1 from=1002
+2026-12-23 00:26:59,429 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797965819.1/answer "HTTP/1.1 204 No Content"
+2026-12-23 00:27:00,576 [INFO] session_manager: Session created call_id=CALL-88F750296C9B phone=1002 direction=inbound
+2026-12-23 00:27:00,584 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/externalMedia?app=thinklab-ai&external_host=10.164.154.125%3A7001&format=ulaw&connection_type=client&direction=both&data=1797965819.1 "HTTP/1.1 200 OK"
+2026-12-23 00:27:00,585 [INFO] __main__: ExternalMedia ch=1797965819.1 ext_id=1797965820.2
+2026-12-23 00:27:00,587 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges?type=mixing "HTTP/1.1 200 OK"
+2026-12-23 00:27:00,590 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges/f40140a7-28af-458e-9421-653d3421e408/addChannel?channel=1797965819.1%2C1797965820.2 "HTTP/1.1 204 No Content"
+2026-12-23 00:27:00,629 [INFO] __main__: RTP src ('10.164.154.125', 58289) → channel 1797965819.1 (sender updated)
+2026-12-23 00:27:02,508 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_flash_v2_5)
+2026-12-23 00:27:04,397 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-23 00:27:07,048 [INFO] __main__: [1797965819.1] utterance captured: 5.76s audio
+2026-12-23 00:27:08,865 [INFO] faster_whisper: Processing audio with duration 00:05.760
+2026-12-23 00:27:44,983 [INFO] __main__: [1797965819.1] utterance captured: 36.78s audio
+2026-12-23 00:27:45,403 [INFO] faster_whisper: Processing audio with duration 00:36.780
+2026-12-23 00:27:48,912 [INFO] __main__: [1797965819.1] utterance captured: 1.10s audio
+2026-12-23 00:27:49,102 [INFO] faster_whisper: Processing audio with duration 00:01.100
+2026-12-23 00:27:58,884 [INFO] __main__: [1797965819.1] utterance captured: 5.04s audio
+2026-12-23 00:27:59,069 [INFO] faster_whisper: Processing audio with duration 00:05.040
+2026-12-23 00:28:07,057 [INFO] __main__: [1797965819.1] utterance captured: 3.84s audio
+2026-12-23 00:28:07,310 [INFO] faster_whisper: Processing audio with duration 00:03.840
+2026-12-23 00:28:11,114 [INFO] __main__: [1797965819.1] utterance captured: 2.42s audio
+2026-12-23 00:28:11,364 [INFO] faster_whisper: Processing audio with duration 00:02.420
+2026-12-23 00:28:15,573 [INFO] __main__: [1797965819.1] utterance captured: 1.28s audio
+2026-12-23 00:28:15,831 [INFO] faster_whisper: Processing audio with duration 00:01.280
+2026-12-23 00:28:21,335 [INFO] __main__: [1797965819.1] utterance captured: 3.48s audio
+2026-12-23 00:28:21,489 [INFO] faster_whisper: Processing audio with duration 00:03.480
+2026-12-23 00:28:23,712 [INFO] __main__: [1797965819.1] utterance captured: 1.12s audio
+2026-12-23 00:28:23,950 [INFO] faster_whisper: Processing audio with duration 00:01.120
+2026-12-23 00:28:27,792 [INFO] __main__: [1797965819.1] utterance captured: 1.12s audio
+2026-12-23 00:28:28,028 [INFO] faster_whisper: Processing audio with duration 00:01.120
+2026-12-23 00:28:31,030 [INFO] __main__: [1797965819.1] utterance captured: 1.10s audio
+2026-12-23 00:28:31,187 [INFO] faster_whisper: Processing audio with duration 00:01.100
+2026-12-23 00:28:35,173 [INFO] __main__: [1797965819.1] utterance captured: 2.42s audio
+2026-12-23 00:28:35,338 [INFO] faster_whisper: Processing audio with duration 00:02.420
+2026-12-23 00:28:39,197 [INFO] __main__: [1797965819.1] utterance captured: 3.74s audio
+2026-12-23 00:28:39,359 [INFO] faster_whisper: Processing audio with duration 00:03.740
+2026-12-23 00:28:40,720 [INFO] __main__: [1797965819.1] utterance captured: 1.12s audio
+2026-12-23 00:28:40,912 [INFO] faster_whisper: Processing audio with duration 00:01.120
+2026-12-23 00:30:54,713 [INFO] __main__: [1797965819.1] STT result: 'Hello.'
+2026-12-23 00:30:54,717 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/bridges/f40140a7-28af-458e-9421-653d3421e408 "HTTP/1.1 204 No Content"
+2026-12-23 00:30:54,718 [INFO] conversation_engine: [CALL-88F750296C9B] intent=greeting text='Hello.'
+2026-12-23 00:30:54,735 [INFO] session_manager: Session closed call_id=CALL-88F750296C9B status=completed duration=234s turns=1
+2026-12-23 00:30:54,736 [INFO] __main__: Call ended ch=1797965819.1
+2026-12-23 00:30:54,736 [INFO] __main__: Inbound call ch=1797965941.3 from=1002
+2026-12-23 00:31:00,910 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-23 00:31:00,937 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-23 00:31:02,680 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-23 00:31:02,682 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-23 00:31:02,699 [INFO] conversation_engine: [CALL-88F750296C9B] reply generated in 7.98s
+2026-12-23 00:31:02,703 [INFO] __main__: [1797965819.1] reply generated: নমস্কার! থিঙ্কল্যাব ডায়াগনস্টিক ল্যাবরেটরিতে আপনাকে স্বাগতম। আমি বাংলায় কথা বলতে পারি। বলুন, আজ আপনাকে কীভাবে সাহায্য 
+2026-12-23 00:31:02,704 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797965941.3/answer "HTTP/1.1 404 Not Found"
+2026-12-23 00:31:02,709 [ERROR] __main__: Unhandled ARI event error (StasisStart): Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797965941.3/answer'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+Traceback (most recent call last):
+  File "/Users/debabratadutta/Desktop/train_data/sip_trunk_service.py", line 647, in _run_ari_session
+    await asyncio.to_thread(ari.answer_channel, ch_id)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/thread.py", line 52, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/Users/debabratadutta/Desktop/train_data/sip_trunk_service.py", line 417, in answer_channel
+    self._http.post(f"{self.base_url}/channels/{channel_id}/answer").raise_for_status()
+  File "/Users/debabratadutta/Desktop/train_data/.venv/lib/python3.9/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797965941.3/answer'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-23 00:31:03,378 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-23 00:31:04,794 [INFO] __main__: Call ended ch=1797965941.3
+2026-12-23 00:31:04,795 [INFO] __main__: Inbound call ch=1797966048.4 from=1002
+2026-12-23 00:31:04,808 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797966048.4/answer "HTTP/1.1 204 No Content"
+2026-12-23 00:31:04,867 [INFO] session_manager: Session created call_id=CALL-8AFD727ED0D6 phone=1002 direction=inbound
+2026-12-23 00:31:04,998 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/externalMedia?app=thinklab-ai&external_host=10.164.154.125%3A7001&format=ulaw&connection_type=client&direction=both&data=1797966048.4 "HTTP/1.1 200 OK"
+2026-12-23 00:31:04,999 [INFO] __main__: ExternalMedia ch=1797966048.4 ext_id=1797966064.5
+2026-12-23 00:31:05,002 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges?type=mixing "HTTP/1.1 200 OK"
+2026-12-23 00:31:05,006 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges/2048710d-f13c-4cbf-9f21-c11ff623a872/addChannel?channel=1797966048.4%2C1797966064.5 "HTTP/1.1 204 No Content"
+2026-12-23 00:31:05,022 [INFO] __main__: RTP src ('10.164.154.125', 58289) → channel 1797966048.4 (sender updated)
+2026-12-23 00:31:05,429 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-23 00:31:15,190 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/channels/1797965819.1 "HTTP/1.1 404 Not Found"
+2026-12-23 00:31:15,192 [WARNING] __main__: Hangup failed 1797965819.1: Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797965819.1'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-23 00:31:42,909 [INFO] __main__: [1797965819.1] STT result: 'अलो।'
+2026-12-23 00:31:42,910 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-23 00:31:46,324 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-23 00:31:46,326 [INFO] intent_classifier: Qwen intent classifier ready in 3.4s
+2026-12-23 00:31:49,030 [INFO] conversation_engine: [CALL-88F750296C9B] intent=greeting text='अलो।'
+2026-12-23 00:31:49,699 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-23 00:31:51,409 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-23 00:31:51,414 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-23 00:31:51,429 [INFO] conversation_engine: [CALL-88F750296C9B] reply generated in 8.52s
+2026-12-23 00:31:51,430 [INFO] __main__: [1797965819.1] reply generated: নমস্কার! থিঙ্কল্যাব ডায়াগনস্টিক ল্যাবরেটরিতে আপনাকে স্বাগতম। বলুন, আজ আপনাকে কীভাবে সাহায্য করতে পারি?
+2026-12-23 00:31:51,949 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-23 00:31:53,487 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/bridges/2048710d-f13c-4cbf-9f21-c11ff623a872 "HTTP/1.1 204 No Content"
+2026-12-23 00:31:53,502 [INFO] session_manager: Session closed call_id=CALL-8AFD727ED0D6 status=completed duration=48s turns=1
+2026-12-23 00:31:53,502 [INFO] __main__: Call ended ch=1797966048.4
+2026-12-23 00:32:01,357 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/channels/1797965819.1 "HTTP/1.1 404 Not Found"
+2026-12-23 00:32:01,359 [WARNING] __main__: Hangup failed 1797965819.1: Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797965819.1'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-23 00:32:34,808 [INFO] __main__: [1797965819.1] STT result: 'अलो।'
+2026-12-23 00:32:37,401 [INFO] conversation_engine: [CALL-88F750296C9B] intent=greeting text='अलो।'
+2026-12-23 00:32:38,329 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-23 00:32:41,890 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-23 00:32:41,898 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-23 00:32:41,925 [INFO] conversation_engine: [CALL-88F750296C9B] reply generated in 7.12s
+2026-12-23 00:32:41,929 [INFO] __main__: [1797965819.1] reply generated: নমস্কার! মনে হচ্ছে আপনি অন্য ভাষা বলছেন, কিন্তু আমি কেবল বাংলায় কথা বলতে পারি। বলুন, ডায়াগনস্টিক পরীক্ষার বা অ্যাপয়েন
+2026-12-23 00:32:42,672 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-23 00:32:55,399 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/channels/1797965819.1 "HTTP/1.1 404 Not Found"
+2026-12-23 00:32:55,405 [WARNING] __main__: Hangup failed 1797965819.1: Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797965819.1'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-23 00:36:09,764 [INFO] __main__: [1797965819.1] STT result: 'अलो।'
+2026-12-23 00:36:13,502 [INFO] conversation_engine: [CALL-88F750296C9B] intent=greeting text='अलो।'
+2026-12-23 00:36:14,802 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-23 00:36:16,183 [INFO] httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-23 00:36:16,187 [WARNING] google_genai.types: Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2026-12-23 00:36:16,202 [INFO] conversation_engine: [CALL-88F750296C9B] reply generated in 6.44s
+2026-12-23 00:36:16,202 [INFO] __main__: [1797965819.1] reply generated: নমস্কার! আপনি কি বাংলায় কথা বলতে চান? ডায়াগনস্টিক পরীক্ষা, ডাক্তার দেখানো বা রিপোর্ট সংক্রান্ত কোনো সাহায্য লাগবে কি?
+2026-12-23 00:36:16,726 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-23 00:36:26,028 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/channels/1797965819.1 "HTTP/1.1 404 Not Found"
+2026-12-23 00:36:26,030 [WARNING] __main__: Hangup failed 1797965819.1: Client error '404 Not Found' for url 'http://127.0.0.1:8088/ari/channels/1797965819.1'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-23 00:37:46,036 [INFO] __main__: [1797965819.1] STT result: ''
+2026-12-23 00:37:46,625 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-23 01:44:34,487 [INFO] __main__: ThinkLab SIP agent starting …
+2026-12-23 01:44:34,487 [INFO] __main__: Initialising database …
+2026-12-23 01:44:34,489 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-23 01:44:34,489 [INFO] __main__: Loading knowledge base …
+2026-12-23 01:44:34,522 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-23 01:44:34,523 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-23 01:44:34,859 [INFO] rag_implement: Embedder loaded from local cache in 0.4s
+2026-12-23 01:44:40,274 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-23 01:44:40,274 [INFO] __main__: Building conversation engine …
+2026-12-23 01:44:40,274 [INFO] __main__: Initialising TTS engine …
+2026-12-23 01:44:40,275 [INFO] __main__: Initialising LIS service …
+2026-12-23 01:44:40,275 [INFO] __main__: Loading Whisper STT model (medium) …
+2026-12-23 01:44:43,164 [INFO] __main__: All components ready.
+2026-12-23 01:44:43,165 [INFO] __main__: RTP UDP server bound to 0.0.0.0:7001
+2026-12-23 01:44:45,562 [INFO] __main__: Connecting to Asterisk ARI WebSocket: ws://127.0.0.1:8088/ari
+2026-12-23 01:44:45,593 [INFO] __main__: ARI WebSocket connected (app=thinklab-ai). Waiting for calls...
+2026-12-23 01:51:46,640 [INFO] __main__: Inbound call ch=1797970906.6 from=1002
+2026-12-23 01:51:46,649 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/1797970906.6/answer "HTTP/1.1 204 No Content"
+2026-12-23 01:51:51,454 [INFO] session_manager: Session created call_id=CALL-3CDE653DED54 phone=1002 direction=inbound
+2026-12-23 01:51:51,461 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/channels/externalMedia?app=thinklab-ai&external_host=10.164.154.125%3A7001&format=ulaw&connection_type=client&direction=both&data=1797970906.6 "HTTP/1.1 200 OK"
+2026-12-23 01:51:51,461 [INFO] __main__: ExternalMedia ch=1797970906.6 ext_id=1797970911.7
+2026-12-23 01:51:51,463 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges?type=mixing "HTTP/1.1 200 OK"
+2026-12-23 01:51:51,471 [INFO] httpx: HTTP Request: POST http://127.0.0.1:8088/ari/bridges/78d8994f-0d18-42b2-af7f-cc37cfc41440/addChannel?channel=1797970906.6%2C1797970911.7 "HTTP/1.1 204 No Content"
+2026-12-23 01:51:51,609 [INFO] __main__: RTP src ('10.164.154.125', 58049) → channel 1797970906.6 (sender updated)
+2026-12-23 01:52:40,900 [INFO] httpx: HTTP Request: DELETE http://127.0.0.1:8088/ari/bridges/78d8994f-0d18-42b2-af7f-cc37cfc41440 "HTTP/1.1 204 No Content"
+2026-12-23 01:52:40,915 [INFO] session_manager: Session closed call_id=CALL-3CDE653DED54 status=completed duration=49s turns=1
+2026-12-23 01:52:40,915 [INFO] __main__: Call ended ch=1797970906.6
+2026-12-23 01:52:55,053 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_flash_v2_5)
+2026-12-23 01:52:56,100 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-23 02:17:31,779 [INFO] __main__: Call ended ch=1797970911.7
+2026-12-23 02:17:42,280 [INFO] __main__: Call ended ch=1797966064.5
+2026-12-23 02:18:06,304 [INFO] __main__: Call ended ch=1797965820.2

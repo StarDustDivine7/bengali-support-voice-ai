@@ -1,0 +1,41 @@
+/Users/debabratadutta/Desktop/train_data/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+2026-12-21 00:46:49,300 [INFO] __main__: ============================================================
+2026-12-21 00:46:49,301 [INFO] __main__: ThinkLab Voice AI — TELEPHONY MODE starting …
+2026-12-21 00:46:49,301 [INFO] __main__: Public URL: https://enunciatively-untombed-rachell.ngrok-free.dev
+2026-12-21 00:46:49,301 [INFO] __main__: ============================================================
+INFO:     Started server process [80248]
+INFO:     Waiting for application startup.
+2026-12-21 00:46:49,383 [INFO] telephony: ThinkLab telephony server starting (provider=twilio) …
+2026-12-21 00:46:49,386 [INFO] db: Database initialised at storage/database/thinklab.db
+2026-12-21 00:46:49,388 [INFO] db: Seeded 8 doctors
+2026-12-21 00:46:49,389 [INFO] db: Seeded 12 lab tests
+2026-12-21 00:46:49,417 [INFO] db: Seeded 6 patients
+2026-12-21 00:46:49,448 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: mps
+2026-12-21 00:46:49,448 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-12-21 00:46:49,704 [INFO] rag_implement: Embedder loaded from local cache in 0.3s
+2026-12-21 00:46:49,709 [INFO] rag_implement: Loaded 15 embeddings from cache (fp=a6f676ffc318a65b)
+2026-12-21 00:46:49,709 [INFO] telephony: RAG ready: 15 chunks
+[2026-12-21 00:46:50.396] [ctranslate2] [thread 9036759] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+2026-12-21 00:46:50,455 [INFO] telephony: STT ready
+2026-12-21 00:46:50,456 [INFO] intent_classifier: Loading Qwen intent classifier from Qwen/Qwen2.5-0.5B-Instruct …
+2026-12-21 00:46:50,456 [INFO] telephony: Conversation engine ready
+2026-12-21 00:46:50,462 [INFO] phone_call_service: Reminder engine started — polling every 60s for bookings starting in ~60 minutes
+2026-12-21 00:46:50,462 [INFO] telephony: Telephony server ready on port 8000
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+/Users/debabratadutta/Desktop/train_data/.venv/lib/python3.9/site-packages/google/auth/__init__.py:54: FutureWarning: You are using a Python version 3.9 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.9"), FutureWarning)
+/Users/debabratadutta/Desktop/train_data/.venv/lib/python3.9/site-packages/google/oauth2/__init__.py:40: FutureWarning: You are using a Python version 3.9 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.9"), FutureWarning)
+2026-12-21 00:46:51,377 [INFO] conversation_engine: Gemini client initialised (gemini-3.5-flash-lite)
+2026-12-21 00:46:51,423 [INFO] conversation_engine: Groq client initialised (qwen/qwen3.8-27b)
+2026-12-21 00:46:51,543 [INFO] elevenlabs_tts: ElevenLabs client initialised (voice=e2Nvu6DxnBLGLsWQdFib model=eleven_flash_v2_5)
+INFO:     127.0.0.1:50462 - "GET /health HTTP/1.1" 200 OK
+2026-12-21 00:46:52,105 [INFO] httpx: HTTP Request: POST https://api.elevenlabs.io/v1/text-to-speech/e2Nvu6DxnBLGLsWQdFib?output_format=mp3_44100_128 "HTTP/1.1 200 OK"
+2026-12-21 00:46:52,106 [INFO] elevenlabs_tts: ElevenLabs TTS warmup successful
+2026-12-21 00:46:54,764 [INFO] intent_classifier: Using base Qwen for intent classification (no adapter at outputs/checkpoint-500)
+2026-12-21 00:46:54,766 [INFO] intent_classifier: Qwen intent classifier ready in 4.3s
+2026-12-22 14:42:34,827 [ERROR] phone_call_service: Reminder scan error: disk I/O error
+2026-12-22 20:12:03,122 [ERROR] phone_call_service: Reminder scan error: disk I/O error
+2026-12-23 04:26:14,374 [ERROR] phone_call_service: Reminder scan error: disk I/O error
